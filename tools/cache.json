@@ -19544,6 +19544,7 @@
 }
 ],
 "method:/wow-forever/alchemy-in-wow-forever-leveling-guide-and-trainers": [],
+"method:/wow-forever/argent-dawn-reputation-guide-in-wow-forever-how-to-earn-rep-all-argent-dawn-items": [],
 "method:/wow-forever/azerorth-commerce-authority-and-durotar-supply-and-logistics-reputation-guide": [],
 "method:/wow-forever/blacksmithing-in-wow-forever-leveling-guide-and-trainers": [],
 "method:/wow-forever/class-guides": [],
@@ -42474,6 +42475,27 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/#build=auth-rogue-combat-leveling",
 "category": "Leveo"
+},
+{
+"class": "ROGUE",
+"ranks": [
+"30530020251051231",
+"3020332212000000000",
+"000000000000000000"
+],
+"points": [
+33,
+18,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Assassination Rogue PvP Build",
+"spec": "Assassination",
+"source": "RankedBoost",
+"url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/#build=auth-rogue-assassination-pvp",
+"category": "PvP"
 }
 ],
 "rankedboost:PRIEST": [
@@ -43030,6 +43052,27 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/druid/#build=auth-druid-feral-combat-tank",
 "category": "PvE"
+},
+{
+"class": "DRUID",
+"ranks": [
+"0000000000000000",
+"05202302123002120500",
+"3550304000010000"
+],
+"points": [
+0,
+30,
+21
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Feral Combat Druid PvP Build",
+"spec": "Feral Combat",
+"source": "RankedBoost",
+"url": "https://rankedboost.com/world-of-warcraft/forever/build/druid/#build=auth-druid-feral-combat-pvp",
+"category": "PvP"
 }
 ],
 "wft:/builds/affliction-warlock-solo-10-20/": [
