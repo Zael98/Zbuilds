@@ -3567,14 +3567,14 @@
 {
 "class": "ROGUE",
 "ranks": [
-"00532301251151031",
-"3023030202012000000",
-"000000000000000000"
+"00530311231251031",
+"3203030202010300000",
+"001000000000000000"
 ],
 "points": [
-33,
-18,
-0
+31,
+19,
+1
 ],
 "order": [
 [
@@ -3619,15 +3619,15 @@
 ],
 [
 1,
+6
+],
+[
+1,
 8
 ],
 [
 1,
-5
-],
-[
-1,
-5
+7
 ],
 [
 1,
@@ -3636,6 +3636,18 @@
 [
 1,
 9
+],
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+1,
+10
 ],
 [
 1,
@@ -3643,23 +3655,11 @@
 ],
 [
 1,
-10
+12
 ],
 [
 1,
-10
-],
-[
-1,
-10
-],
-[
-1,
-10
-],
-[
-1,
-10
+12
 ],
 [
 1,
@@ -3703,7 +3703,11 @@
 ],
 [
 2,
-1
+2
+],
+[
+2,
+2
 ],
 [
 2,
@@ -3715,23 +3719,7 @@
 ],
 [
 2,
-3
-],
-[
-2,
-3
-],
-[
-2,
-6
-],
-[
-2,
-6
-],
-[
-2,
-6
+1
 ],
 [
 2,
@@ -3744,6 +3732,18 @@
 [
 2,
 4
+],
+[
+2,
+6
+],
+[
+2,
+6
+],
+[
+2,
+6
 ],
 [
 2,
@@ -3752,14 +3752,6 @@
 [
 2,
 10
-],
-[
-1,
-12
-],
-[
-1,
-6
 ],
 [
 2,
@@ -3775,11 +3767,19 @@
 ],
 [
 2,
-13
+14
 ],
 [
 2,
-13
+14
+],
+[
+2,
+14
+],
+[
+3,
+3
 ]
 ],
 "level": null,
@@ -3787,7 +3787,7 @@
 "name": "Mutilate Assassination",
 "spec": "Assassination",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-2222233355c7788a99999RRRRRgfffdhhhjjmmmkkk66b5nnrvv~71309-de92effd",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-22222333555c488999abbRRRRRgfffdiihhhkkkmmm66nnrwwwA~71309-de92effd",
 "guide": "https://www.icy-veins.com/wow-forever/assassination-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -4481,8 +4481,8 @@
 {
 "class": "ROGUE",
 "ranks": [
-"00532301101000000",
-"3210032202012321551",
+"00530320201000000",
+"3200132202012321551",
 "000000000000000000"
 ],
 "points": [
@@ -4492,64 +4492,128 @@
 ],
 "order": [
 [
-2,
-2
-],
-[
-2,
-2
-],
-[
-2,
-1
-],
-[
-2,
-1
-],
-[
-2,
-1
-],
-[
-2,
-6
-],
-[
-2,
-6
-],
-[
-2,
-6
-],
-[
-2,
-7
-],
-[
-2,
-7
-],
-[
-2,
-10
-],
-[
-2,
-10
-],
-[
-2,
-8
-],
-[
-2,
-8
-],
-[
-2,
+1,
 3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+1,
+6
+],
+[
+1,
+6
+],
+[
+1,
+6
+],
+[
+1,
+7
+],
+[
+1,
+7
+],
+[
+1,
+9
+],
+[
+1,
+9
+],
+[
+1,
+11
+],
+[
+2,
+1
+],
+[
+2,
+1
+],
+[
+2,
+1
+],
+[
+2,
+2
+],
+[
+2,
+2
+],
+[
+2,
+5
+],
+[
+2,
+6
+],
+[
+2,
+6
+],
+[
+2,
+6
+],
+[
+2,
+7
+],
+[
+2,
+7
+],
+[
+2,
+10
+],
+[
+2,
+10
+],
+[
+2,
+8
+],
+[
+2,
+8
 ],
 [
 2,
@@ -4613,87 +4677,23 @@
 ],
 [
 2,
-18
-],
-[
-2,
-18
-],
-[
-2,
-18
-],
-[
-2,
-18
-],
-[
-2,
 19
 ],
 [
-1,
-3
+2,
+18
 ],
 [
-1,
-3
+2,
+18
 ],
 [
-1,
-3
+2,
+18
 ],
 [
-1,
-3
-],
-[
-1,
-3
-],
-[
-1,
-4
-],
-[
-1,
-4
-],
-[
-1,
-4
-],
-[
-1,
-5
-],
-[
-1,
-5
-],
-[
-1,
-6
-],
-[
-1,
-6
-],
-[
-1,
-6
-],
-[
-1,
-8
-],
-[
-1,
-9
-],
-[
-1,
-11
+2,
+18
 ]
 ],
 "level": null,
@@ -4701,21 +4701,21 @@
 "name": "Sinister Strike Combat",
 "spec": "Combat",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-iihhhmmmpp66nnjrvvwwwSStuuuuusssssx2222233377555c8a~71309-de92effd",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-222223335554488ahhhiilmmmpp66nnrvvwwwSStuuuuusxssss~71309-de92effd",
 "guide": "https://www.icy-veins.com/wow-forever/combat-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
 {
 "class": "ROGUE",
 "ranks": [
-"00532301101000000",
-"3203030202012321551",
-"000000000000000000"
+"00530300200000000",
+"3203030202012321351",
+"005000000000000000"
 ],
 "points": [
-16,
-35,
-0
+13,
+33,
+5
 ],
 "order": [
 [
@@ -4828,14 +4828,6 @@
 ],
 [
 2,
-17
-],
-[
-2,
-17
-],
-[
-2,
 18
 ],
 [
@@ -4892,14 +4884,6 @@
 ],
 [
 1,
-5
-],
-[
-1,
-5
-],
-[
-1,
 6
 ],
 [
@@ -4909,10 +4893,6 @@
 [
 1,
 6
-],
-[
-1,
-8
 ],
 [
 1,
@@ -4920,7 +4900,27 @@
 ],
 [
 1,
-11
+9
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
 ]
 ],
 "level": null,
@@ -4928,7 +4928,7 @@
 "name": "Backtstab Combat",
 "spec": "Combat",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-iihhhkkkmmmnn66wwvvwrSStuuuuusssssx2222233377555c8a~71309-de92effd",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-iihhhkkkmmmnn66wwvvwrSStuuusssssx2222233355588AAAAA~71309-de92effd",
 "guide": "https://www.icy-veins.com/wow-forever/combat-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -6535,7 +6535,7 @@
 "class": "SHAMAN",
 "ranks": [
 "0533031020000000",
-"053030310051212251",
+"055030110051212251",
 "0000000000000000"
 ],
 "points": [
@@ -6546,6 +6546,26 @@
 "order": [
 [
 2,
+3
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+2,
 2
 ],
 [
@@ -6575,34 +6595,14 @@
 [
 2,
 5
-],
-[
-2,
-3
-],
-[
-2,
-3
-],
-[
-2,
-3
-],
-[
-2,
-7
-],
-[
-2,
-7
-],
-[
-2,
-7
 ],
 [
 2,
 8
+],
+[
+2,
+7
 ],
 [
 2,
@@ -6630,6 +6630,14 @@
 ],
 [
 2,
+13
+],
+[
+2,
+13
+],
+[
+2,
 16
 ],
 [
@@ -6647,14 +6655,6 @@
 [
 2,
 14
-],
-[
-2,
-13
-],
-[
-2,
-13
 ],
 [
 2,
@@ -6702,18 +6702,6 @@
 ],
 [
 1,
-6
-],
-[
-1,
-6
-],
-[
-1,
-6
-],
-[
-1,
 3
 ],
 [
@@ -6726,15 +6714,27 @@
 ],
 [
 1,
-4
+6
 ],
 [
 1,
-4
+6
+],
+[
+1,
+6
 ],
 [
 1,
 7
+],
+[
+1,
+4
+],
+[
+1,
+4
 ],
 [
 1,
@@ -6754,20 +6754,20 @@
 "name": "Standard Endgame PvE Build",
 "spec": "Enhancement",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-hhhhhkkkiiinnnorrrrrsvvuutllwwwwwx11111555222336388~71309-de92effd",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-iiiiihhhhhkkkonrrrrrsllvvuutwwwwwx11111222555633388~71309-de92effd",
 "guide": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
 {
 "class": "SHAMAN",
 "ranks": [
-"5030031000000000",
-"053030310051212221",
+"5030010000000000",
+"055030110051212251",
 "0530000000000000"
 ],
 "points": [
-12,
-31,
+9,
+34,
 8
 ],
 "order": [
@@ -6801,31 +6801,7 @@
 ],
 [
 2,
-5
-],
-[
-2,
-5
-],
-[
-2,
-5
-],
-[
-2,
-8
-],
-[
-2,
-7
-],
-[
-2,
-7
-],
-[
-2,
-7
+3
 ],
 [
 2,
@@ -6833,11 +6809,27 @@
 ],
 [
 2,
-13
+3
 ],
 [
 2,
-13
+5
+],
+[
+2,
+5
+],
+[
+2,
+5
+],
+[
+2,
+7
+],
+[
+2,
+8
 ],
 [
 2,
@@ -6845,11 +6837,19 @@
 ],
 [
 2,
+13
+],
+[
+2,
 11
 ],
 [
 2,
 11
+],
+[
+2,
+13
 ],
 [
 2,
@@ -6882,6 +6882,18 @@
 [
 2,
 14
+],
+[
+2,
+17
+],
+[
+2,
+17
+],
+[
+2,
+17
 ],
 [
 2,
@@ -6949,18 +6961,6 @@
 ],
 [
 1,
-6
-],
-[
-1,
-6
-],
-[
-1,
-6
-],
-[
-1,
 3
 ],
 [
@@ -6973,7 +6973,7 @@
 ],
 [
 1,
-7
+6
 ]
 ],
 "level": null,
@@ -6981,7 +6981,7 @@
 "name": "Solo and Dungeon Level 60 Build",
 "spec": "Enhancement",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-hhhhhiikkkonnnillsrrrrrvvuutwwxzzzzzAAA000005552226~71309-de92effd",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-hhhhhiiiiikkknoslrrlrrrvvuutwwwwwxzzzzzAAA000002225~71309-de92effd",
 "guide": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -12464,13 +12464,13 @@
 {
 "class": "ROGUE",
 "ranks": [
-"02530201200000000",
-"3200000000000000000",
-"305223031301001151"
+"00530301000000000",
+"3200030000000000000",
+"005230231321101151"
 ],
 "points": [
-15,
-5,
+12,
+8,
 31
 ],
 "order": [
@@ -12496,39 +12496,11 @@
 ],
 [
 3,
-6
+7
 ],
 [
 3,
-6
-],
-[
-3,
-6
-],
-[
-3,
-1
-],
-[
-3,
-1
-],
-[
-3,
-10
-],
-[
-3,
-10
-],
-[
-3,
-10
-],
-[
-3,
-9
+7
 ],
 [
 3,
@@ -12536,31 +12508,51 @@
 ],
 [
 3,
+4
+],
+[
+3,
+5
+],
+[
+3,
+8
+],
+[
+3,
+8
+],
+[
+3,
+8
+],
+[
+3,
+9
+],
+[
+3,
+10
+],
+[
+3,
+10
+],
+[
+3,
+10
+],
+[
+3,
 12
 ],
 [
 3,
-1
+11
 ],
 [
 3,
-5
-],
-[
-3,
-5
-],
-[
-3,
-16
-],
-[
-2,
-2
-],
-[
-2,
-2
+11
 ],
 [
 3,
@@ -12568,15 +12560,11 @@
 ],
 [
 3,
-8
+16
 ],
 [
 3,
-8
-],
-[
-3,
-8
+13
 ],
 [
 3,
@@ -12612,15 +12600,27 @@
 ],
 [
 2,
+2
+],
+[
+2,
+2
+],
+[
+2,
 1
 ],
 [
-1,
-2
+2,
+6
 ],
 [
 1,
-2
+3
+],
+[
+1,
+3
 ],
 [
 1,
@@ -12648,11 +12648,11 @@
 ],
 [
 1,
-3
+6
 ],
 [
 1,
-3
+6
 ],
 [
 1,
@@ -12660,23 +12660,23 @@
 ],
 [
 1,
-9
-],
-[
-1,
-6
-],
-[
-1,
 6
 ],
 [
 3,
-4
+5
 ],
 [
-1,
-9
+3,
+5
+],
+[
+2,
+6
+],
+[
+2,
+6
 ]
 ],
 "level": null,
@@ -12684,7 +12684,7 @@
 "name": "Subtlety Bleed Build",
 "spec": "Subtlety",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-AAAAAEEEBBKKKJLGByyNiiMFFFPPPPPQhhh1122233322c855L8~71309-de92effd",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-AAAAADDLLyFFFJKKKGCCMNOPPPPPQhhiihm2222233355c5yymm~71309-de92effd",
 "guide": "https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -19782,6 +19782,7 @@
 "method:/wow-forever/fishing-in-wow-forever-leveling-guide-fishing-items-trainers": [],
 "method:/wow-forever/full-quest-guide-for-alcaz-prison-in-wow-forever-how-to-get-and-complete-all-quests": [],
 "method:/wow-forever/full-quest-guide-for-kroldok-stronghold-in-wow-forever-how-to-get-and-complete-all-quests": [],
+"method:/wow-forever/guardians-of-hyjal-reputation-guide-and-all-item-rewards-in-wow-forever": [],
 "method:/wow-forever/herbalism-in-wow-forever-leveling-guide-herbalism-items-enchants-trainers": [],
 "method:/wow-forever/leatherworking-in-wow-forever-leveling-guide-and-trainers": [],
 "method:/wow-forever/leveling-guides": [],
@@ -19789,6 +19790,7 @@
 "method:/wow-forever/mining-in-wow-forever-leveling-guide-mining-items-enchants-trainers": [],
 "method:/wow-forever/skinning-in-wow-forever-leveling-guide-skinning-items-enchants-trainers": [],
 "method:/wow-forever/tailoring-in-wow-forever-1-300-leveling-guide-and-trainers": [],
+"method:/wow-forever/the-watchers-reputation-guide-and-all-reputation-rewards-in-wow-forever": [],
 "method:/wow-forever/timbermaw-hold-reputation-guide-wow-forever-how-to-earn-rep-all-items": [],
 "method:/wow-forever/wow-forever-cooking-profession-leveling-guide-items-and-trainers": [],
 "method:/wow-forever/wow-forever-druid-leveling-guide-and-talents": [
