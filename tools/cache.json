@@ -9497,13 +9497,13 @@
 {
 "class": "PRIEST",
 "ranks": [
-"005305001030000000",
-"03505103032021531",
+"005303001330010000",
+"03505103030021531",
 "00000000000000000"
 ],
 "points": [
-17,
-34,
+19,
+32,
 0
 ],
 "order": [
@@ -9574,14 +9574,6 @@
 [
 2,
 8
-],
-[
-2,
-11
-],
-[
-2,
-11
 ],
 [
 2,
@@ -9677,14 +9669,6 @@
 ],
 [
 1,
-6
-],
-[
-1,
-6
-],
-[
-1,
 11
 ],
 [
@@ -9710,6 +9694,22 @@
 [
 1,
 4
+],
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+1,
+14
 ]
 ],
 "level": null,
@@ -9717,7 +9717,7 @@
 "name": "Full Throttle Group Healer",
 "spec": "Holy",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-jjjkkkkkmmmmmnpppssrrruuvwwwwwyxxx2222255555aaa8333~71427-622df3b1",
+"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-jjjkkkkkmmmmmnppprrruuvwwwwwyxxx22222555aaa8333999d~71427-622df3b1",
 "guide": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-spec-builds-talents",
 "category": "PvE"
 }
