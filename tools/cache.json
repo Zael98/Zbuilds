@@ -3339,13 +3339,13 @@
 "class": "WARRIOR",
 "ranks": [
 "30303213132215201",
-"050500050110000000",
-"200000000000000000"
+"050500050120000000",
+"100000000000000000"
 ],
 "points": [
 32,
-17,
-2
+18,
+1
 ],
 "order": [
 [
@@ -3545,8 +3545,8 @@
 11
 ],
 [
-3,
-1
+2,
+11
 ],
 [
 3,
@@ -3558,7 +3558,7 @@
 "name": "Mortal Strike Two Handed Build",
 "spec": "Arms",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-0002224445567778999aabbcdddddeegiiiiikkkkkqqqqqQryy~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-0002224445567778999aabbcdddddeegiiiiikkkkkqqqqqQrry~71427-116dcc74",
 "guide": "https://www.icy-veins.com/wow-forever/arms-warrior-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -5164,8 +5164,8 @@
 {
 "class": "WARLOCK",
 "ranks": [
-"00200000000000000",
-"0005003231220301351",
+"01100000000000000",
+"0035003131020301351",
 "0550005003000000"
 ],
 "points": [
@@ -5175,80 +5175,8 @@
 ],
 "order": [
 [
-3,
-3
-],
-[
-3,
-3
-],
-[
-3,
-3
-],
-[
-3,
-3
-],
-[
-3,
-3
-],
-[
-3,
-2
-],
-[
-3,
-2
-],
-[
-3,
-2
-],
-[
-3,
-2
-],
-[
-3,
-2
-],
-[
-3,
-7
-],
-[
-3,
-7
-],
-[
-3,
-7
-],
-[
-3,
-7
-],
-[
-3,
-7
-],
-[
-3,
-10
-],
-[
-3,
-10
-],
-[
-3,
-10
-],
-[
 1,
-3
+2
 ],
 [
 1,
@@ -5256,7 +5184,15 @@
 ],
 [
 2,
-4
+3
+],
+[
+2,
+3
+],
+[
+2,
+3
 ],
 [
 2,
@@ -5276,7 +5212,7 @@
 ],
 [
 2,
-8
+4
 ],
 [
 2,
@@ -5309,30 +5245,38 @@
 [
 2,
 9
-],
-[
-2,
-11
-],
-[
-2,
-11
-],
-[
-2,
-14
-],
-[
-2,
-14
-],
-[
-2,
-14
 ],
 [
 2,
 12
+],
+[
+2,
+12
+],
+[
+2,
+14
+],
+[
+2,
+14
+],
+[
+2,
+14
+],
+[
+2,
+17
+],
+[
+2,
+17
+],
+[
+2,
+17
 ],
 [
 2,
@@ -5340,18 +5284,6 @@
 ],
 [
 2,
-17
-],
-[
-2,
-17
-],
-[
-2,
-17
-],
-[
-2,
 18
 ],
 [
@@ -5369,14 +5301,82 @@
 [
 2,
 18
-],
-[
-2,
-12
 ],
 [
 2,
 19
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+2
+],
+[
+3,
+2
+],
+[
+3,
+2
+],
+[
+3,
+2
+],
+[
+3,
+2
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+10
+],
+[
+3,
+10
+],
+[
+3,
+10
 ]
 ],
 "level": null,
@@ -5384,7 +5384,7 @@
 "name": "Demonic Pact Succubus Build",
 "spec": "Demonology",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-CCCCCBBBBBGGGGGJJJ22kkkkkoonnnqppprruuuswxxxyyyyysz~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-12jjjkkkkkonnnqpppssuuuxxxwyyyyyzCCCCCBBBBBGGGGGJJJ~71427-116dcc74",
 "guide": "https://www.icy-veins.com/wow-forever/demonology-warlock-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -5393,19 +5393,23 @@
 {
 "class": "WARLOCK",
 "ranks": [
-"05200000000000000",
+"25100000000000000",
 "0050203001000000000",
-"0050355103101351"
+"0050345103101351"
 ],
 "points": [
-7,
+8,
 11,
-33
+32
 ],
 "order": [
 [
 1,
-2
+1
+],
+[
+1,
+1
 ],
 [
 1,
@@ -5425,11 +5429,7 @@
 ],
 [
 1,
-3
-],
-[
-1,
-3
+2
 ],
 [
 2,
@@ -5476,7 +5476,7 @@
 10
 ],
 [
-3,
+1,
 3
 ],
 [
@@ -5497,23 +5497,7 @@
 ],
 [
 3,
-6
-],
-[
-3,
-6
-],
-[
-3,
-6
-],
-[
-3,
-6
-],
-[
-3,
-6
+3
 ],
 [
 3,
@@ -5526,6 +5510,14 @@
 [
 3,
 5
+],
+[
+3,
+6
+],
+[
+3,
+6
 ],
 [
 3,
@@ -5553,7 +5545,7 @@
 ],
 [
 3,
-10
+11
 ],
 [
 3,
@@ -5562,6 +5554,237 @@
 [
 3,
 10
+],
+[
+3,
+10
+],
+[
+3,
+13
+],
+[
+3,
+14
+],
+[
+3,
+14
+],
+[
+3,
+14
+],
+[
+3,
+6
+],
+[
+3,
+15
+],
+[
+3,
+15
+],
+[
+3,
+15
+],
+[
+3,
+15
+],
+[
+3,
+15
+],
+[
+3,
+16
+],
+[
+3,
+6
+]
+],
+"level": null,
+"beta": null,
+"name": "Demonic Sacrifice Destruction Fire Talent Build",
+"spec": "Destruction",
+"source": "Icy Veins",
+"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-0011111jjjjjllnnnq2CCCCCEEEFFGGGGGHKJJJMNNNFOOOOOPF~71427-116dcc74",
+"guide": "https://www.icy-veins.com/wow-forever/destruction-warlock-ranged-dps-pve-spec-builds-talents",
+"category": "PvE"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"25500000132000000",
+"0000000000000000000",
+"0050355103101351"
+],
+"points": [
+18,
+0,
+33
+],
+"order": [
+[
+1,
+1
+],
+[
+1,
+1
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+1,
+11
+],
+[
+1,
+11
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+6
+],
+[
+3,
+6
+],
+[
+3,
+6
+],
+[
+3,
+6
+],
+[
+3,
+6
+],
+[
+3,
+5
+],
+[
+3,
+5
+],
+[
+3,
+5
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+7
+],
+[
+3,
+10
+],
+[
+3,
+10
+],
+[
+3,
+10
+],
+[
+3,
+8
 ],
 [
 3,
@@ -5606,14 +5829,18 @@
 [
 3,
 16
+],
+[
+1,
+9
 ]
 ],
 "level": null,
 "beta": null,
-"name": "Demonic Sacrifice Destruction Fire Talent Build",
+"name": "Pandemic Destruction DoT Talent Build",
 "spec": "Destruction",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-1111122jjjjjllnnnqCCCCCFFFFFEEEGGGGGHJJJKMNNNOOOOOP~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-001111122222999aaCCCCCFFFFFEEEGGGGGJJJHKMNNNOOOOOP8~71427-116dcc74",
 "guide": "https://www.icy-veins.com/wow-forever/destruction-warlock-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -9040,7 +9267,7 @@
 "class": "WARRIOR",
 "ranks": [
 "30303213102000000",
-"050530055102100231",
+"050530035122100231",
 "000000000000000000"
 ],
 "points": [
@@ -9051,18 +9278,6 @@
 "order": [
 [
 1,
-1
-],
-[
-1,
-1
-],
-[
-1,
-1
-],
-[
-1,
 3
 ],
 [
@@ -9075,19 +9290,31 @@
 ],
 [
 1,
-5
+1
 ],
 [
 1,
-5
-],
-[
-1,
-5
+1
 ],
 [
 1,
 6
+],
+[
+1,
+6
+],
+[
+1,
+5
+],
+[
+1,
+5
+],
+[
+1,
+5
 ],
 [
 1,
@@ -9107,7 +9334,11 @@
 ],
 [
 1,
-6
+1
+],
+[
+1,
+9
 ],
 [
 1,
@@ -9159,23 +9390,23 @@
 ],
 [
 2,
-5
-],
-[
-2,
-5
-],
-[
-2,
-5
-],
-[
-2,
 8
 ],
 [
 2,
 8
+],
+[
+2,
+5
+],
+[
+2,
+5
+],
+[
+2,
+5
 ],
 [
 2,
@@ -9203,6 +9434,14 @@
 ],
 [
 2,
+11
+],
+[
+2,
+11
+],
+[
+2,
 13
 ],
 [
@@ -9215,19 +9454,11 @@
 ],
 [
 2,
-8
-],
-[
-2,
 16
 ],
 [
 2,
 16
-],
-[
-2,
-17
 ],
 [
 2,
@@ -9242,12 +9473,8 @@
 18
 ],
 [
-1,
-9
-],
-[
 2,
-8
+17
 ],
 [
 2,
@@ -9259,7 +9486,7 @@
 "name": "Bloodthirst Dual Wield Build",
 "spec": "Fury",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-000222444567775aaiiiiikkkkklllqqoooooQtssqppvvvx8qq~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-2220055444677708aaiiiiikkkkkqqllloooooQrrtssppvvxvq~71427-116dcc74",
 "guide": "https://www.icy-veins.com/wow-forever/fury-warrior-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
