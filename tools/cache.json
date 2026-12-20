@@ -2875,7 +2875,908 @@
 ]
 ]
 },
-"popular": [],
+"popular": [
+{
+"class": "WARRIOR",
+"ranks": [
+"05020000000000000",
+"050000000000000000",
+"250533120321021351"
+],
+"points": [
+7,
+5,
+39
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Protection",
+"spec": "Protection",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warrior/60/0502-05-250533120321021351-12"
+},
+{
+"class": "WARRIOR",
+"ranks": [
+"30303213002000000",
+"050530055120100231",
+"000000000000000000"
+],
+"points": [
+17,
+33,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Fury",
+"spec": "Fury",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warrior/60/30303213002-050530055120100231--12"
+},
+{
+"class": "WARRIOR",
+"ranks": [
+"30303213132215201",
+"050500050120000000",
+"100000000000000000"
+],
+"points": [
+32,
+18,
+1
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Arms",
+"spec": "Arms",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warrior/60/30303213132215201-05050005012-1-12"
+},
+{
+"class": "WARRIOR",
+"ranks": [
+"04000000000000000",
+"050500050000000000",
+"050530120301021351"
+],
+"points": [
+4,
+15,
+32
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Protection",
+"spec": "Protection",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warrior/60/04-05050005-050530120301021351-12"
+},
+{
+"class": "WARRIOR",
+"ranks": [
+"03303213032215111",
+"550001350100000000",
+"000000000000000000"
+],
+"points": [
+31,
+20,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Arms",
+"spec": "Arms",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warrior/60/03303213032215111-5500013501--12"
+},
+{
+"class": "PALADIN",
+"ranks": [
+"05005000200000000",
+"50300000000000000",
+"05233011201301351"
+],
+"points": [
+12,
+8,
+31
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Retribution",
+"spec": "Retribution",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/paladin/60/050050002-503-05233011201301351-12"
+},
+{
+"class": "PALADIN",
+"ranks": [
+"00000000000000000",
+"05302102313501531",
+"50233000201000000"
+],
+"points": [
+0,
+35,
+16
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Protection",
+"spec": "Protection",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/paladin/60/-05302102313501531-50233000201-12"
+},
+{
+"class": "PALADIN",
+"ranks": [
+"05025210221001000",
+"00000000000000000",
+"05233021201300350"
+],
+"points": [
+21,
+0,
+30
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Retribution",
+"spec": "Retribution",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/paladin/60/05025210221001--0523302120130035-12"
+},
+{
+"class": "PALADIN",
+"ranks": [
+"05025010222101000",
+"00000000000000000",
+"05223021201301350"
+],
+"points": [
+21,
+0,
+30
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Retribution",
+"spec": "Retribution",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/paladin/60/05025010222101--0522302120130135-12"
+},
+{
+"class": "PALADIN",
+"ranks": [
+"50320215022101251",
+"50122100000000000",
+"05030000000000000"
+],
+"points": [
+32,
+11,
+8
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Holy",
+"spec": "Holy",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/paladin/60/50320215022101251-501221-0503-12"
+},
+{
+"class": "HUNTER",
+"ranks": [
+"5000000000000000",
+"0050050010000000",
+"500230230250222151"
+],
+"points": [
+5,
+11,
+35
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Survival",
+"spec": "Survival",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/hunter/60/5-005005001-500230230250222151-12"
+},
+{
+"class": "HUNTER",
+"ranks": [
+"5120201505101251",
+"0050352000500000",
+"000000000000000000"
+],
+"points": [
+31,
+20,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Beast Mastery",
+"spec": "Beast Mastery",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/hunter/60/5120201505101251-00503520005--12"
+},
+{
+"class": "HUNTER",
+"ranks": [
+"5120201505101251",
+"3050052001400000",
+"000000000000000000"
+],
+"points": [
+31,
+20,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Beast Mastery",
+"spec": "Beast Mastery",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/hunter/60/5120201505101251-30500520014--12"
+},
+{
+"class": "HUNTER",
+"ranks": [
+"5000000000000000",
+"3053552011523051",
+"500000000000000000"
+],
+"points": [
+5,
+41,
+5
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Marksmanship",
+"spec": "Marksmanship",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/hunter/60/5-3053552011523051-5-12"
+},
+{
+"class": "HUNTER",
+"ranks": [
+"5120201505101251",
+"0053052001400000",
+"000000000000000000"
+],
+"points": [
+31,
+20,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Beast Mastery",
+"spec": "Beast Mastery",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/hunter/60/5120201505101251-00530520014--12"
+},
+{
+"class": "ROGUE",
+"ranks": [
+"00530320200000000",
+"3200330212012321551",
+"000000000000000000"
+],
+"points": [
+15,
+36,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Combat",
+"spec": "Combat",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/rogue/60/005303202-3200330212012321551--12"
+},
+{
+"class": "ROGUE",
+"ranks": [
+"30532020201251231",
+"3203000000000000000",
+"005210201000000000"
+],
+"points": [
+32,
+8,
+11
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Assassination",
+"spec": "Assassination",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/rogue/60/30532020201251231-3203-005210201-12"
+},
+{
+"class": "ROGUE",
+"ranks": [
+"00530301000000000",
+"3200030000000000000",
+"005233031321001151"
+],
+"points": [
+12,
+8,
+31
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Subtlety",
+"spec": "Subtlety",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/rogue/60/00530301-320003-005233031321001151-12"
+},
+{
+"class": "ROGUE",
+"ranks": [
+"30502021201000000",
+"3200022000000000000",
+"032213231321101100"
+],
+"points": [
+16,
+9,
+26
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Subtlety",
+"spec": "Subtlety",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/rogue/60/30502021201-3200022-0322132313211011-12"
+},
+{
+"class": "ROGUE",
+"ranks": [
+"00530320201000000",
+"3210032202012321551",
+"000000000000000000"
+],
+"points": [
+16,
+35,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Combat",
+"spec": "Combat",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/rogue/60/00530320201-3210032202012321551--12"
+},
+{
+"class": "PRIEST",
+"ranks": [
+"005005001030000000",
+"00000000000000000",
+"50052201251312251"
+],
+"points": [
+14,
+0,
+37
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Shadow",
+"spec": "Shadow",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/priest/60/00500500103--50052201251312251-12"
+},
+{
+"class": "PRIEST",
+"ranks": [
+"005205031330011531",
+"02505003030000000",
+"00000000000000000"
+],
+"points": [
+33,
+18,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Discipline",
+"spec": "Discipline",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/priest/60/005205031330011531-0250500303--12"
+},
+{
+"class": "PRIEST",
+"ranks": [
+"005005001330010000",
+"03505103030121531",
+"00000000000000000"
+],
+"points": [
+18,
+33,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Holy",
+"spec": "Holy",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/priest/60/00500500133001-03505103030121531--12"
+},
+{
+"class": "PRIEST",
+"ranks": [
+"525335031030001001",
+"30515100202000000",
+"00000000000000000"
+],
+"points": [
+32,
+19,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Discipline",
+"spec": "Discipline",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/priest/60/525335031030001001-30515100202--12"
+},
+{
+"class": "PRIEST",
+"ranks": [
+"005303001330010000",
+"03505103030021531",
+"00000000000000000"
+],
+"points": [
+19,
+32,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Holy",
+"spec": "Holy",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/priest/60/00530300133001-03505103030021531--12"
+},
+{
+"class": "SHAMAN",
+"ranks": [
+"0530000000000000",
+"055030313051212251",
+"0400000000000000"
+],
+"points": [
+8,
+39,
+4
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Enhancement",
+"spec": "Enhancement",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/shaman/60/053-055030313051212251-04-12"
+},
+{
+"class": "SHAMAN",
+"ranks": [
+"0530000000000000",
+"052030313051212211",
+"0530200010000000"
+],
+"points": [
+8,
+32,
+11
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Enhancement",
+"spec": "Enhancement",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/shaman/60/053-052030313051212211-053020001-12"
+},
+{
+"class": "SHAMAN",
+"ranks": [
+"0530000000000000",
+"054030310051212251",
+"0530000000000000"
+],
+"points": [
+8,
+35,
+8
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Enhancement",
+"spec": "Enhancement",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/shaman/60/053-054030310051212251-053-12"
+},
+{
+"class": "SHAMAN",
+"ranks": [
+"0000000000000000",
+"055000000000000000",
+"5530003315513151"
+],
+"points": [
+0,
+10,
+41
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Restoration",
+"spec": "Restoration",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/shaman/60/-055-5530003315513151-12"
+},
+{
+"class": "SHAMAN",
+"ranks": [
+"5500331023121351",
+"050000000000000000",
+"0530200010000000"
+],
+"points": [
+35,
+5,
+11
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #8: Elemental",
+"spec": "Elemental",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/shaman/60/5500331023121351-05-053020001-12"
+},
+{
+"class": "MAGE",
+"ranks": [
+"250205203100311531",
+"35000000000000000",
+"033030000000000000"
+],
+"points": [
+34,
+8,
+9
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Arcane",
+"spec": "Arcane",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/mage/60/250205203100311531-35-03303-12"
+},
+{
+"class": "MAGE",
+"ranks": [
+"230205200100300000",
+"00000000000000000",
+"052530001101331251"
+],
+"points": [
+18,
+0,
+33
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Frost",
+"spec": "Frost",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/mage/60/2302052001003--052530001101331251-12"
+},
+{
+"class": "MAGE",
+"ranks": [
+"250205223100311531",
+"55000000200000000",
+"003000000000000000"
+],
+"points": [
+36,
+12,
+3
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Arcane",
+"spec": "Arcane",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/mage/60/250205223100311531-550000002-003-12"
+},
+{
+"class": "MAGE",
+"ranks": [
+"050205203100311531",
+"52500001200100000",
+"003000000000000000"
+],
+"points": [
+32,
+16,
+3
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Arcane",
+"spec": "Arcane",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/mage/60/050205203100311531-525000012001-003-12"
+},
+{
+"class": "MAGE",
+"ranks": [
+"230205200100300000",
+"05500301230133131",
+"002000000000000000"
+],
+"points": [
+18,
+31,
+2
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #9: Fire",
+"spec": "Fire",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/mage/60/2302052001003-05500301230133131-002-12"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"05500320035201351",
+"0050203001000000000",
+"0000000000000000"
+],
+"points": [
+35,
+11,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Affliction",
+"spec": "Affliction",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warlock/60/05500320035201351-0050203001--12"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"05500320035201351",
+"0050203001000000000",
+"0500000000000000"
+],
+"points": [
+35,
+11,
+5
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Affliction",
+"spec": "Affliction",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warlock/60/05500320035201351-0050203001-05-12"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"05520323035201351",
+"0050203001000000000",
+"0000000000000000"
+],
+"points": [
+40,
+11,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Affliction",
+"spec": "Affliction",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warlock/60/05520323035201351-0050203001--12"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"01100000000000000",
+"0005003231220301351",
+"0550005003000000"
+],
+"points": [
+2,
+31,
+18
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #6: Demonology",
+"spec": "Demonology",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warlock/60/011-0005003231220301351-0550005003-12"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"05000000000000000",
+"0050203001000000000",
+"2050355103101351"
+],
+"points": [
+5,
+11,
+35
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Destruction",
+"spec": "Destruction",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warlock/60/05-0050203001-2050355103101351-12"
+},
+{
+"class": "DRUID",
+"ranks": [
+"0510220100000000",
+"05202102123012120000",
+"0553100100100000"
+],
+"points": [
+11,
+24,
+16
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #1: Feral Combat",
+"spec": "Feral Combat",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/druid/60/05102201-0520210212301212-05531001001-12"
+},
+{
+"class": "DRUID",
+"ranks": [
+"4532220110001000",
+"00000000000000000000",
+"0553003103113050"
+],
+"points": [
+21,
+0,
+30
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #2: Restoration",
+"spec": "Restoration",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/druid/60/4532220110001--055300310311305-12"
+},
+{
+"class": "DRUID",
+"ranks": [
+"0500220000000000",
+"55200002123012125001",
+"0550000000000000"
+],
+"points": [
+9,
+32,
+10
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Feral Combat",
+"spec": "Feral Combat",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/druid/60/050022-55200002123012125001-055-12"
+},
+{
+"class": "DRUID",
+"ranks": [
+"5532220115201351",
+"00000000000000000000",
+"0553000000000000"
+],
+"points": [
+38,
+0,
+13
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Balance",
+"spec": "Balance",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/druid/60/5532220115201351--0553-12"
+},
+{
+"class": "DRUID",
+"ranks": [
+"0500220000000000",
+"50230202123102125510",
+"0500000000000000"
+],
+"points": [
+9,
+37,
+5
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Feral Combat",
+"spec": "Feral Combat",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/druid/60/050022-5023020212310212551-05-12"
+}
+],
 "iv:/wow-forever/affliction-warlock-ranged-dps-pve-guide": [
 {
 "class": "WARLOCK",
@@ -42531,13 +43432,13 @@
 {
 "class": "WARRIOR",
 "ranks": [
-"30303213102000000",
-"050530055102100231",
+"30303213002000000",
+"050530045122100231",
 "000000000000000000"
 ],
 "points": [
-18,
-33,
+17,
+34,
 0
 ],
 "order": null,
@@ -42573,14 +43474,14 @@
 {
 "class": "WARRIOR",
 "ranks": [
-"05003000000000000",
-"050000000000000000",
-"255530120300021351"
+"04000000000000000",
+"050500050000000000",
+"050530120301021351"
 ],
 "points": [
-8,
-5,
-38
+4,
+15,
+32
 ],
 "order": null,
 "level": 60,
@@ -42590,6 +43491,27 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/warrior/#build=auth-warrior-protection-tank",
 "category": "PvE"
+},
+{
+"class": "WARRIOR",
+"ranks": [
+"05000000000000000",
+"050500050000000000",
+"250433120001001351"
+],
+"points": [
+5,
+15,
+31
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Protection Warrior Leveling Build",
+"spec": "Protection",
+"source": "RankedBoost",
+"url": "https://rankedboost.com/world-of-warcraft/forever/build/warrior/#build=auth-warrior-protection-leveling",
+"category": "Leveo"
 },
 {
 "class": "WARRIOR",
@@ -42616,13 +43538,13 @@
 "class": "WARRIOR",
 "ranks": [
 "30303213132215201",
-"050500050110000000",
-"200000000000000000"
+"050500050120000000",
+"100000000000000000"
 ],
 "points": [
 32,
-17,
-2
+18,
+1
 ],
 "order": null,
 "level": 60,
@@ -42639,13 +43561,13 @@
 "class": "PALADIN",
 "ranks": [
 "50320215012101251",
-"51022000200000000",
-"05030000000000000"
+"50002000000000000",
+"05033000200000000"
 ],
 "points": [
 31,
-12,
-8
+7,
+13
 ],
 "order": null,
 "level": 60,
@@ -42660,13 +43582,13 @@
 "class": "PALADIN",
 "ranks": [
 "00000000000000000",
-"55302102513521531",
-"52000000000000000"
+"05302102313501531",
+"50233000201000000"
 ],
 "points": [
 0,
-44,
-7
+35,
+16
 ],
 "order": null,
 "level": 60,
@@ -42682,7 +43604,7 @@
 "ranks": [
 "05005000200000000",
 "50300000000000000",
-"05233301001301351"
+"05233011201301351"
 ],
 "points": [
 12,
@@ -42789,7 +43711,7 @@
 "ranks": [
 "5000000000000000",
 "0050052010000000",
-"500230230250220151"
+"500230230050222151"
 ],
 "points": [
 5,
@@ -42852,14 +43774,14 @@
 {
 "class": "ROGUE",
 "ranks": [
-"00530320251551031",
-"3023030101000000000",
-"002000000000000000"
+"00530311231251031",
+"3023030202010300000",
+"001000000000000000"
 ],
 "points": [
-36,
-13,
-2
+31,
+19,
+1
 ],
 "order": null,
 "level": 60,
@@ -42874,7 +43796,7 @@
 "class": "ROGUE",
 "ranks": [
 "00530320201000000",
-"3210330111012321551",
+"3200132202012321551",
 "000000000000000000"
 ],
 "points": [
@@ -42911,6 +43833,27 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/#build=auth-rogue-subtlety-pvp",
 "category": "PvP"
+},
+{
+"class": "ROGUE",
+"ranks": [
+"00530201100000000",
+"3200030000000000000",
+"005233031321001151"
+],
+"points": [
+12,
+8,
+31
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Subtlety Rogue DPS Build",
+"spec": "Subtlety",
+"source": "RankedBoost",
+"url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/#build=auth-rogue-subtlety-dps",
+"category": "PvE"
 },
 {
 "class": "ROGUE",
@@ -42959,14 +43902,14 @@
 {
 "class": "PRIEST",
 "ranks": [
-"005304000030000000",
+"005303000030000000",
 "30000000000000000",
-"50042101251312051"
+"50042201251312051"
 ],
 "points": [
-15,
+14,
 3,
-33
+34
 ],
 "order": null,
 "level": 60,
@@ -42980,8 +43923,8 @@
 {
 "class": "PRIEST",
 "ranks": [
-"005305001030000000",
-"03505103032021531",
+"005005031030000000",
+"23505003030121531",
 "00000000000000000"
 ],
 "points": [
@@ -43002,7 +43945,7 @@
 "class": "PRIEST",
 "ranks": [
 "005005031330011531",
-"30505103102000000",
+"03505103030000000",
 "00000000000000000"
 ],
 "points": [
@@ -43087,13 +44030,13 @@
 {
 "class": "SHAMAN",
 "ranks": [
-"5500331023121351",
-"050000000000000000",
+"5500331023001351",
+"053000000000000000",
 "0532000010000000"
 ],
 "points": [
-35,
-5,
+32,
+8,
 11
 ],
 "order": null,
@@ -43108,14 +44051,14 @@
 {
 "class": "SHAMAN",
 "ranks": [
-"0530000000000000",
-"054030310051012251",
-"0500500000000000"
+"0530031000000000",
+"053030310051212251",
+"0500000000000000"
 ],
 "points": [
-8,
-33,
-10
+12,
+34,
+5
 ],
 "order": null,
 "level": 60,
@@ -43238,7 +44181,7 @@
 "ranks": [
 "050205102000300000",
 "00000000000000000",
-"053500030101331251"
+"053500020121331241"
 ],
 "points": [
 18,
@@ -43343,7 +44286,7 @@
 {
 "class": "WARLOCK",
 "ranks": [
-"05200000000000000",
+"25000000000000000",
 "0050203001000000000",
 "0050355103101351"
 ],
@@ -43408,14 +44351,14 @@
 {
 "class": "DRUID",
 "ranks": [
-"0500200000000000",
-"55230202123112125011",
-"0500000000000000"
+"0500220000000000",
+"50230202123102125010",
+"0550000000000000"
 ],
 "points": [
-7,
-39,
-5
+9,
+32,
+10
 ],
 "order": null,
 "level": 60,
@@ -43431,7 +44374,7 @@
 "ranks": [
 "0530200100000000",
 "00000000000000000000",
-"5553025103113051"
+"5553005103113251"
 ],
 "points": [
 11,
@@ -43493,7 +44436,7 @@
 "class": "DRUID",
 "ranks": [
 "0500220000000000",
-"55000032023012125001",
+"53200032123012124001",
 "0550000000000000"
 ],
 "points": [
@@ -43514,7 +44457,7 @@
 "class": "DRUID",
 "ranks": [
 "0000000000000000",
-"55030032123102125510",
+"50230332123102125510",
 "0550000000000000"
 ],
 "points": [
@@ -43551,6 +44494,29 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/druid/#build=auth-druid-feral-combat-pvp",
 "category": "PvP"
+}
+],
+"wft:/builds/affliction-warlock-raid-dps-60/": [
+{
+"class": "WARLOCK",
+"ranks": [
+"05500320035201351",
+"0050203001000000000",
+"0500000000000000"
+],
+"points": [
+35,
+11,
+5
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Affliction Warlock Raid DPS (35/11/5 · Wrack & Shadow Mastery)",
+"spec": "Affliction",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/affliction-warlock-raid-dps-60/",
+"category": "PvE"
 }
 ],
 "wft:/builds/affliction-warlock-solo-10-20/": [
@@ -43621,6 +44587,121 @@
 "category": "Leveo"
 }
 ],
+"wft:/builds/arcane-mage-raid-dps-60/": [
+{
+"class": "MAGE",
+"ranks": [
+"250205203100311531",
+"35000000000000000",
+"033030000000000000"
+],
+"points": [
+34,
+8,
+9
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Arcane Mage Raid DPS (34/8/9 · Arcane Power)",
+"spec": "Arcane",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/arcane-mage-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/arms-warrior-raid-dps-60/": [
+{
+"class": "WARRIOR",
+"ranks": [
+"03303213032215111",
+"550001350100000000",
+"000000000000000000"
+],
+"points": [
+31,
+20,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Arms Two-Handed Warrior Raid DPS (31/20/0 · Mortal Strike)",
+"spec": "Arms",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/arms-warrior-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/assassination-rogue-raid-dps-60/": [
+{
+"class": "ROGUE",
+"ranks": [
+"00530320250551031",
+"3203030000000000000",
+"005000000000000000"
+],
+"points": [
+35,
+11,
+5
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Assassination Mutilate Rogue Raid DPS (35/11/5 · Mutilate)",
+"spec": "Assassination",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/assassination-rogue-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/balance-druid-raid-dps-60/": [
+{
+"class": "DRUID",
+"ranks": [
+"5532220115201351",
+"00000000000000000000",
+"0553000000000000"
+],
+"points": [
+38,
+0,
+13
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Balance Druid Raid Caster DPS (38/0/13 · Eclipse & Moonkin)",
+"spec": "Balance",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/balance-druid-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/beast-mastery-hunter-raid-dps-60/": [
+{
+"class": "HUNTER",
+"ranks": [
+"5120201505101251",
+"0050352000500000",
+"000000000000000000"
+],
+"points": [
+31,
+20,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Beast Mastery Hunter Raid DPS (31/20/0 · Bestial Wrath & Frenzy)",
+"spec": "Beast Mastery",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/beast-mastery-hunter-raid-dps-60/",
+"category": "PvE"
+}
+],
 "wft:/builds/beast-mastery-hunter-solo-10-20/": [
 {
 "class": "HUNTER",
@@ -43687,6 +44768,29 @@
 "source": "WoW Forever Talent",
 "url": "https://wowforevertalent.com/builds/beast-mastery-hunter-solo-10-20/",
 "category": "Leveo"
+}
+],
+"wft:/builds/combat-rogue-raid-dps-60/": [
+{
+"class": "ROGUE",
+"ranks": [
+"00530320200000000",
+"3200330212012321551",
+"000000000000000000"
+],
+"points": [
+15,
+36,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Combat Swords Rogue Raid DPS (15/36/0 · Adrenaline Rush)",
+"spec": "Combat",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/combat-rogue-raid-dps-60/",
+"category": "PvE"
 }
 ],
 "wft:/builds/combat-rogue-solo-10-20/": [
@@ -43757,6 +44861,52 @@
 "category": "Leveo"
 }
 ],
+"wft:/builds/demonology-warlock-raid-dps-60/": [
+{
+"class": "WARLOCK",
+"ranks": [
+"00500000000000000",
+"0050233201211031351",
+"2055000100000000"
+],
+"points": [
+5,
+33,
+13
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Demonology Warlock Raid DPS (5/33/13 · Demonic Pact & Soul Link)",
+"spec": "Demonology",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/demonology-warlock-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/destruction-warlock-raid-dps-60/": [
+{
+"class": "WARLOCK",
+"ranks": [
+"05000000000000000",
+"0050203001000000000",
+"2050355103101351"
+],
+"points": [
+5,
+11,
+35
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Destruction Warlock Raid DPS (5/11/35 · Incinerate & Bane of Havoc)",
+"spec": "Destruction",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/destruction-warlock-raid-dps-60/",
+"category": "PvE"
+}
+],
 "wft:/builds/discipline-priest-dungeon-healing-10-20/": [
 {
 "class": "PRIEST",
@@ -43822,6 +44972,75 @@
 "spec": "Discipline",
 "source": "WoW Forever Talent",
 "url": "https://wowforevertalent.com/builds/discipline-priest-dungeon-healing-10-20/",
+"category": "PvE"
+}
+],
+"wft:/builds/discipline-priest-raid-healer-60/": [
+{
+"class": "PRIEST",
+"ranks": [
+"005205031330011531",
+"02505003030000000",
+"00000000000000000"
+],
+"points": [
+33,
+18,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Discipline Priest Raid Healer (33/18/0 · Power Infusion & Penance)",
+"spec": "Discipline",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/discipline-priest-raid-healer-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/elemental-shaman-raid-dps-60/": [
+{
+"class": "SHAMAN",
+"ranks": [
+"5500331023121351",
+"050000000000000000",
+"0530200010000000"
+],
+"points": [
+35,
+5,
+11
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Elemental Shaman Raid DPS (35/5/11 · Lightning Mastery & Tidal Focus)",
+"spec": "Elemental",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/elemental-shaman-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/enhancement-shaman-raid-dps-60/": [
+{
+"class": "SHAMAN",
+"ranks": [
+"0530000000000000",
+"055030313051212251",
+"0400000000000000"
+],
+"points": [
+8,
+39,
+4
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Enhancement Shaman Raid DPS (8/39/4 · Maelstrom Weapon & Rage)",
+"spec": "Enhancement",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/enhancement-shaman-raid-dps-60/",
 "category": "PvE"
 }
 ],
@@ -43961,6 +45180,75 @@
 "category": "PvE"
 }
 ],
+"wft:/builds/feral-druid-raid-tank-60/": [
+{
+"class": "DRUID",
+"ranks": [
+"0500220000000000",
+"55200002123012125001",
+"0550000000000000"
+],
+"points": [
+9,
+32,
+10
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Feral Druid Raid Tank & Hybrid (9/32/10 · Shifting Power)",
+"spec": "Feral Combat",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/feral-druid-raid-tank-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/fire-mage-raid-dps-60/": [
+{
+"class": "MAGE",
+"ranks": [
+"230205200100300000",
+"05500301230133131",
+"002000000000000000"
+],
+"points": [
+18,
+31,
+2
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Fire Mage Raid DPS (18/31/2 · Combustion & Heating Up)",
+"spec": "Fire",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/fire-mage-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/frost-mage-raid-dps-60/": [
+{
+"class": "MAGE",
+"ranks": [
+"230205200100300000",
+"00000000000000000",
+"052530001101331251"
+],
+"points": [
+18,
+0,
+33
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Frost Mage Raid & Onyxia DPS (18/0/33 · Winter's Chill)",
+"spec": "Frost",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/frost-mage-raid-dps-60/",
+"category": "PvE"
+}
+],
 "wft:/builds/frost-mage-solo-10-20/": [
 {
 "class": "MAGE",
@@ -44027,6 +45315,29 @@
 "source": "WoW Forever Talent",
 "url": "https://wowforevertalent.com/builds/frost-mage-solo-10-20/",
 "category": "Leveo"
+}
+],
+"wft:/builds/fury-warrior-raid-dps-60/": [
+{
+"class": "WARRIOR",
+"ranks": [
+"30303213002000000",
+"050530055121100231",
+"000000000000000000"
+],
+"points": [
+17,
+34,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Fury Dual-Wield Warrior Raid DPS (17/34/0 · Bloodthirst & Impale)",
+"spec": "Fury",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/fury-warrior-raid-dps-60/",
+"category": "PvE"
 }
 ],
 "wft:/builds/fury-warrior-solo-10-20/": [
@@ -44097,6 +45408,75 @@
 "category": "Leveo"
 }
 ],
+"wft:/builds/holy-paladin-raid-healer-60/": [
+{
+"class": "PALADIN",
+"ranks": [
+"50320215022101251",
+"50122100000000000",
+"05030000000000000"
+],
+"points": [
+32,
+11,
+8
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Holy Paladin Raid Healer (32/11/8 · Light's Vigil)",
+"spec": "Holy",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/holy-paladin-raid-healer-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/holy-priest-raid-healer-60/": [
+{
+"class": "PRIEST",
+"ranks": [
+"005303001330010000",
+"03505103030021531",
+"00000000000000000"
+],
+"points": [
+19,
+32,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Holy Priest Raid Healer (19/32/0 · Prayer of Mending & Meditation)",
+"spec": "Holy",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/holy-priest-raid-healer-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/marksmanship-hunter-raid-dps-60/": [
+{
+"class": "HUNTER",
+"ranks": [
+"5000000000000000",
+"3053552011523051",
+"500000000000000000"
+],
+"points": [
+5,
+41,
+5
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Marksmanship Hunter Raid DPS (5/41/5 · Sniper Shot & Trueshot)",
+"spec": "Marksmanship",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/marksmanship-hunter-raid-dps-60/",
+"category": "PvE"
+}
+],
 "wft:/builds/protection-paladin-dungeon-tank-10-20/": [
 {
 "class": "PALADIN",
@@ -44162,6 +45542,190 @@
 "spec": "Protection",
 "source": "WoW Forever Talent",
 "url": "https://wowforevertalent.com/builds/protection-paladin-dungeon-tank-10-20/",
+"category": "PvE"
+}
+],
+"wft:/builds/protection-paladin-raid-tank-60/": [
+{
+"class": "PALADIN",
+"ranks": [
+"00000000000000000",
+"05302102313501531",
+"50233000201000000"
+],
+"points": [
+0,
+35,
+16
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Protection Paladin Raid & Dungeon Tank (0/35/16 · Shieldsworn)",
+"spec": "Protection",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/protection-paladin-raid-tank-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/protection-warrior-raid-tank-60/": [
+{
+"class": "WARRIOR",
+"ranks": [
+"05020000000000000",
+"050000000000000000",
+"250533120321021351"
+],
+"points": [
+7,
+5,
+39
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Protection Warrior Raid Tank (7/5/39 · Shield Slam & Bastion)",
+"spec": "Protection",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/protection-warrior-raid-tank-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/restoration-druid-raid-healer-60/": [
+{
+"class": "DRUID",
+"ranks": [
+"4532220110001000",
+"00000000000000000000",
+"0553003103113050"
+],
+"points": [
+21,
+0,
+30
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Restoration Druid Raid Healer (21/0/30 · Nature's Grace / Swiftness)",
+"spec": "Restoration",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/restoration-druid-raid-healer-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/restoration-shaman-raid-healer-60/": [
+{
+"class": "SHAMAN",
+"ranks": [
+"0000000000000000",
+"055000000000000000",
+"5530003315513151"
+],
+"points": [
+0,
+10,
+41
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Restoration Shaman Raid Healer (0/10/41 · Riptide & Mana Tide)",
+"spec": "Restoration",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/restoration-shaman-raid-healer-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/retribution-paladin-raid-dps-60/": [
+{
+"class": "PALADIN",
+"ranks": [
+"05005000200000000",
+"50300000000000000",
+"05233011201301351"
+],
+"points": [
+12,
+8,
+31
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Retribution Paladin Raid DPS (12/8/31 · Unsealed Wrath)",
+"spec": "Retribution",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/retribution-paladin-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/shadow-priest-raid-dps-60/": [
+{
+"class": "PRIEST",
+"ranks": [
+"005005001030000000",
+"00000000000000000",
+"50052201251312251"
+],
+"points": [
+14,
+0,
+37
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Shadow Priest Raid DPS (14/0/37 · Shadowform & Early Demise)",
+"spec": "Shadow",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/shadow-priest-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/subtlety-rogue-raid-dps-60/": [
+{
+"class": "ROGUE",
+"ranks": [
+"00530301000000000",
+"3200030000000000000",
+"005233031321001151"
+],
+"points": [
+12,
+8,
+31
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Subtlety Hemorrhage Rogue (12/8/31 · Premeditation & Hemorrhage)",
+"spec": "Subtlety",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/subtlety-rogue-raid-dps-60/",
+"category": "PvE"
+}
+],
+"wft:/builds/survival-hunter-melee-raid-dps-60/": [
+{
+"class": "HUNTER",
+"ranks": [
+"5000000000000000",
+"0050050010000000",
+"500230230250222151"
+],
+"points": [
+5,
+11,
+35
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Survival Melee Hunter Raid DPS (5/11/35 · Lacerating Strikes)",
+"spec": "Survival",
+"source": "WoW Forever Talent",
+"url": "https://wowforevertalent.com/builds/survival-hunter-melee-raid-dps-60/",
 "category": "PvE"
 }
 ],
