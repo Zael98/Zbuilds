@@ -3,7 +3,9 @@
 local _, ns = ...
 local L = ns.L
 
-local TF_CODE_VERSION = "6"
+-- the code version talentsforever writes now (the updater reads it from the site); older codes are for older trees
+-- (data written before the updater said it: v6)
+local function TfCodeVersion() return tostring(ZbuildsData and ZbuildsData.tfCodeVersion or 6) end
 local TF_SYMS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz056789"
 
 local function split(s, sep)
@@ -46,7 +48,7 @@ local function decodeTalentsForever(code)
     if not slug then error(L.ERR_TF_INVALID, 0) end
     local token, classData = classFromSlug(slug)
     local nt, parts = #classData.trees, split(body, "-")
-    if not (#parts > nt and parts[#parts] == TF_CODE_VERSION) then
+    if not (#parts > nt and parts[#parts] == TfCodeVersion()) then
         error(L.ERR_TF_OLD, 0)
     end
     parts[#parts] = nil

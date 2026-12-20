@@ -36,8 +36,10 @@ IV = "https://www.icy-veins.com"
 # its calculator data, one folder per version ("70888-0650090c"); index.json names the latest
 IV_TALENTS = "https://static.icy-veins.com/r2/icydb/wowf/talents"
 
-# talentsforever build code format v6 (see its page source): one symbol per talent, flat across the trees.
-TF_CODE_VERSION = 6
+# talentsforever build codes: one symbol per talent, flat across the trees, then "-<version>". The version goes up
+# whenever the trees change (codes of older versions are written against older trees, which only its calculator
+# knows how to move). The current one is read from its calculator's script (tf_code_version); this is the fallback.
+TF_CODE_VERSION = 12
 TF_SYMS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz056789"
 # Icy Veins calculator: one character per invested point, in order (each talent's urlId), then "~<version>".
 
@@ -156,6 +158,20 @@ def load_trees():
 
 # ---------------------------------------------------------------- talentsforever build codes
 
+def tf_code_version():
+    """The code version talentsforever writes now: the newest its calculator reads
+    (calc.js: "all.length > nt && ['2', ..., '12'].includes(last)")."""
+    global TF_CODE_VERSION
+    try:
+        home = fetch(TF + "/")
+        script = re.search(r'src="(/calc\.js[^"]*)"', home).group(1)
+        known = re.search(r"\[((?:'\d+',\s*)*'\d+')\]\.includes\(last\)", fetch(TF + script)).group(1)
+        TF_CODE_VERSION = max(int(v) for v in re.findall(r"\d+", known))
+    except Exception as e:
+        warn(f"talentsforever code version: {e} (v{TF_CODE_VERSION} assumed)")
+    return TF_CODE_VERSION
+
+
 def parse_tf_code(code, classes):
     """'shaman/60/050033-0510...--BEFR-6' -> (ClassTrees, level, ranks, order) or raises ValueError."""
     m = re.match(r"^/?([a-z ]+)/(\d+)/([0-9A-Za-z-]*)$", code.strip(), re.I)
@@ -167,7 +183,7 @@ def parse_tf_code(code, classes):
     level = min(60, max(10, int(m.group(2))))
     parts = m.group(3).split("-")
     nt = len(cls.trees)
-    version = int(parts[-1]) if len(parts) > nt and parts[-1] in "23456" else 1
+    version = int(parts[-1]) if len(parts) > nt and re.fullmatch(r"[2-9]|[1-9]\d", parts[-1]) else 1
     if version != TF_CODE_VERSION:
         raise ValueError(f"code version {version} was written for older trees (only v{TF_CODE_VERSION} is read)")
     segs = parts[:-1]
@@ -595,9 +611,12 @@ def trainer_data():
     # keeps the prices and sources of the last good run, and says so in the problems issue
     old = {sp["id"]: {k: sp[k] for k in ("cost", "source") if k in sp}
            for spells in (cache_old.get("trainer") or [{}])[0].values() for sp in spells}
+    failed, blocked = [], None   # (Wowhead refuses robots at times: after a 403 the other classes are not asked)
     for cls, spells in out.items():
         spells.sort(key=lambda sp: (sp["level"], sp["name"], sp["rank"]))
         try:
+            if blocked:
+                raise blocked
             cost = trainer_costs(cls)
             own = [sp for sp in spells if "kind" not in sp]
             priced = sum(1 for sp in own if "cost" in cost.get(sp["id"], {}))
@@ -605,11 +624,16 @@ def trainer_data():
                 raise ValueError(f"only {priced} of {len(own)} ranks priced (the page may have changed)")
         except Exception as e:
             warn(f"trainer {cls}: {e}")
-            problems.append(f"trainer prices {cls}: {e} (kept the last good prices)")
+            if getattr(e, "code", None) == 403:
+                blocked = e
+            failed.append((cls, str(e)))
             cost = old
         for sp in spells:
             sp.update(cost.get(sp["id"], {}))
         print(f"  trainer {cls}: {len(spells)} ranks, {sum('cost' in sp for sp in spells)} with a cost")
+    if failed:   # one line for them all (the addon replaces these prices with those read at the trainer)
+        why = sorted(set(e for _, e in failed))
+        problems.append(f"trainer prices of {', '.join(c for c, _ in failed)}: {'; '.join(why)} (kept the last good prices)")
     return out
 
 
@@ -873,11 +897,19 @@ def wft_plan(path, classes):
     if not cls:
         raise ValueError(f"no class in '{title}'")
     steps = re.findall(r'<li data-talent-id="[^"]+" data-level="(\d+)">[^:<]*:\s*(.+?) \d+/\d+ \([^)<]*\)</li>', page)
-    if not steps:
-        raise ValueError("no point order on the page (the site may have changed)")
-    # (since 2026-11 each name is a link to the class reference: its text only)
-    ranks, order = cls.from_points([clean(name) for _, name in steps])
-    return [make_build(cls, ranks, order, int(steps[-1][0]), name=title, spec=lead_tree(cls, ranks),
+    if steps:
+        # (since 2026-11 each name is a link to the class reference: its text only)
+        ranks, order = cls.from_points([clean(name) for _, name in steps])
+        level = int(steps[-1][0])
+    else:
+        # plans copied from a source with no point order (the level 60 raid ones, since 2026-11-29): the
+        # calculator opens on the final ranks ("<name>, rank N of M" on each talent)
+        final = re.findall(r'aria-label="([^"]+), rank (\d+) of \d+"', page)
+        if not final or not sum(int(r) for _, r in final):
+            raise ValueError("no point order nor ranks on the page (the site may have changed)")
+        ranks, order = cls.from_ranks({clean(name): int(r) for name, r in final}), []
+        level = 60
+    return [make_build(cls, ranks, order, level, name=title, spec=lead_tree(cls, ranks),
                        source="WoW Forever Talent", url=WFT + path, category=wft_category(path))]
 
 
@@ -1147,6 +1179,7 @@ def lua(value, indent=""):
 def main():
     print("Talent trees: talentsforever.com")
     classes = load_trees()
+    print(f"  build codes v{tf_code_version()}")
     cache_new["trees"] = tree_shapes(classes)
     changed_trees.update(token for token, shape in cache_new["trees"].items()
                          if cache_old.get("trees", {}).get(token) != shape)
@@ -1190,6 +1223,7 @@ def main():
         "classes": {c.token: c.to_lua() for c in classes.values()},
         "builds": builds,
         "decoders": decoders[0] if decoders else {},
+        "tfCodeVersion": TF_CODE_VERSION,
         "legacy": legacy[0] if legacy else None,
         "trainer": trainer[0] if trainer else None,
     }
