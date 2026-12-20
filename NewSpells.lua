@@ -26,7 +26,9 @@ local function rankOf(id)
 end
 
 -- Where a spell stands on your bars: the slots holding a lower rank of it (another rank of the same name; with the
--- trainer's data, only a lower one), and whether that very rank is on a bar. Macros are left as they are.
+-- trainer's data, only a lower one), and whether that very rank, or a higher one, is on a bar. A rank the
+-- trainer's data does not have while it has others of the spell is a talent's rank 1 (the game teaches it again
+-- when you change spec). Macros are left as they are.
 local function onBars(id)
     local lower, here, own, rank = {}, false, name(id), rankOf(id)
     for slot = 1, SLOTS do
@@ -37,11 +39,26 @@ local function onBars(id)
                 here = true
             elseif own and name(actionID) == own then
                 local old = rankOf(actionID)
-                if not (old and rank) or old < rank then lower[#lower + 1] = slot end
+                if old and not rank or old and rank and old >= rank then
+                    here = true
+                elseif not (old and rank) or old < rank then
+                    lower[#lower + 1] = slot
+                end
             end
         end
     end
     return lower, here
+end
+
+-- a higher rank of the same spell is already known (the game teaches the lower ones again when you change spec)
+local function knowsHigher(id)
+    local own, rank = name(id), rankOf(id) or 1
+    for _, spell in ipairs(ZbuildsData and ZbuildsData.trainer and ZbuildsData.trainer[ns.PlayerClass()] or {}) do
+        if spell.id ~= id and spell.rank > rank and name(spell.id) == own and not spell.kind
+                and ((IsPlayerSpell and IsPlayerSpell(spell.id)) or (IsSpellKnown and IsSpellKnown(spell.id))) then
+            return true
+        end
+    end
 end
 
 local function label(id)
@@ -193,6 +210,7 @@ ns.NewSpellsRefresh = function() Refresh() end
 local function learned(id)
     if not (id and ns.Option("newSpells")) then return end
     if C_Spell.IsSpellPassive and C_Spell.IsSpellPassive(id) then return end
+    if knowsHigher(id) then return end
     local own, rank = name(id), rankOf(id)
     for k = #pending, 1, -1 do
         local other = pending[k].id

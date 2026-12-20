@@ -61,6 +61,25 @@ fire("PLAYER_LEVEL_UP")
 local _, now12 = shown()
 out[#out + 1] = ("level 12: now %d (due %d)"):format(now12, #ns.TrainerDue().due)
 
+-- a talent's ranks (the trainer sells Mana Tide Totem from rank 2): left out while your spec lacks the talent,
+-- offered with it
+local function manaTide()
+  local n = 0
+  for _, line in ipairs(select(5, shown())) do if line:find("^now|Mana Tide Totem") then n = n + 1 end end
+  return n
+end
+level = 60
+local talent = false
+C_Spell.GetSpellInfo = function(name) if talent and name == "Mana Tide Totem" then return { spellID = 16190 } end end
+known[16190] = nil
+fire("PLAYER_LEVEL_UP")
+local without = manaTide()
+talent, known[16190] = true, true
+ns.RefreshTraining()
+out[#out + 1] = ("talent ranks: without the talent %d, with it %d"):format(without, manaTide())
+talent, known[16190] = false, nil
+level = 12
+
 -- folded away and back
 ns.ToggleTraining(false)
 local _, _, _, folded = shown()

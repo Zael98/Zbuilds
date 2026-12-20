@@ -58,6 +58,13 @@ out[#out+1] = ("replaced: button 1 %s, button 13 %s, healing wave kept %s, curso
   tostring(bars[2] == find("Healing Wave", 1)), tostring(cursor), strip(PRINTED[#PRINTED]))
 out[#out+1] = "left: " .. rows()
 
+-- a change of spec teaches a talent's rank 1 again (a rank the trainer's data does not have) with a higher rank on
+-- the bars: not offered
+local nameOf = C_Spell.GetSpellName
+C_Spell.GetSpellName = function(id) if id == 9002 then return "Lightning Bolt" end return nameOf(id) end
+fire("LEARNED_SPELL_IN_SKILL_LINE", 9002, 1, false)
+out[#out+1] = "talent rank 1 again: " .. rows()
+
 -- Place: Lightning Shield on the cursor, for the button you click
 row(1).action.scripts.OnClick(row(1).action)
 out[#out+1] = ("placed: cursor %s, said %s, window %s"):format(tostring(cursor == find("Lightning Shield", 1)),

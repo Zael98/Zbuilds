@@ -2,6 +2,11 @@
 
 Builds are refreshed from the sites every day; a new version is published whenever any of them changes.
 
+## Changing spec
+
+- **No more lower talent ranks offered for your bars**: when you change spec the game teaches a talent's spell again (Seal of Command's rank 1, for example), and the "New spells" window offered it even with a higher rank already on your bars. A rank lower than one you have, on your bars or known, is left out now.
+- **The spellbook's trainer list leaves out talent spells your spec does not have**: the higher ranks of a spell a talent teaches (Seal of Command, Holy Shock, Mortal Strike...) are only listed while you have that talent.
+
 ## New spells onto your action bars
 
 - **When you learn a spell or a new rank** (at the trainer, from a quest or a talent), a small "New spells" window lists it.

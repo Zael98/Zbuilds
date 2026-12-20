@@ -58,8 +58,31 @@ local function bestRanks()
     return best
 end
 
+-- The spells a talent teaches: the trainer sells only their higher ranks (the data has no rank 1 of them). Their
+-- ranks are worth learning only while your spec has the talent (you know the spell by its name).
+local talentTaught
+local function fromTalent(spell)
+    if not talentTaught then
+        local lowest = {}
+        for _, s in ipairs(classSpells()) do
+            local key = (s.kind or "") .. s.name
+            lowest[key] = math.min(lowest[key] or s.rank, s.rank)
+        end
+        talentTaught = {}
+        for key, rank in pairs(lowest) do if rank > 1 then talentTaught[key] = true end end
+    end
+    return talentTaught[(spell.kind or "") .. spell.name]
+end
+
+local function knowsByName(spell)
+    local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellName(spell) or spell.name)
+    local id = info and info.spellID
+    return id ~= nil and ((IsPlayerSpell and IsPlayerSpell(id)) or (IsSpellKnown and IsSpellKnown(id))) or false
+end
+
 local function wanted(spell, best)
     local have = best[(spell.kind or "") .. spell.name] or 0
+    if have == 0 and not spell.kind and fromTalent(spell) and not knowsByName(spell) then return false, have end
     return spell.rank > have and (not spell.kind or have > 0) and not knows(spell), have
 end
 
