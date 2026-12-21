@@ -3739,6 +3739,26 @@
 {
 "class": "DRUID",
 "ranks": [
+"0532220110000000",
+"05202100100000000000",
+"0553302103110000"
+],
+"points": [
+16,
+11,
+24
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Restoration",
+"spec": "Restoration",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/druid/60/053222011-052021001-055330210311-12"
+},
+{
+"class": "DRUID",
+"ranks": [
 "5532220115201351",
 "00000000000000000000",
 "0553000000000000"
@@ -3751,30 +3771,10 @@
 "order": null,
 "level": 60,
 "beta": null,
-"name": "Popular #4: Balance",
+"name": "Popular #5: Balance",
 "spec": "Balance",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/druid/60/5532220115201351--0553-12"
-},
-{
-"class": "DRUID",
-"ranks": [
-"0500220000000000",
-"50230202123102125510",
-"0500000000000000"
-],
-"points": [
-9,
-37,
-5
-],
-"order": null,
-"level": 60,
-"beta": null,
-"name": "Popular #5: Feral Combat",
-"spec": "Feral Combat",
-"source": "Talents Forever",
-"url": "https://talentsforever.com/druid/60/050022-5023020212310212551-05-12"
 }
 ],
 "iv:/wow-forever/affliction-warlock-ranged-dps-pve-guide": [
