@@ -2899,26 +2899,6 @@
 {
 "class": "WARRIOR",
 "ranks": [
-"30303213002000000",
-"050530055120100231",
-"000000000000000000"
-],
-"points": [
-17,
-33,
-0
-],
-"order": null,
-"level": 60,
-"beta": null,
-"name": "Popular #2: Fury",
-"spec": "Fury",
-"source": "Talents Forever",
-"url": "https://talentsforever.com/warrior/60/30303213002-050530055120100231--12"
-},
-{
-"class": "WARRIOR",
-"ranks": [
 "30303213132215201",
 "050500050120000000",
 "100000000000000000"
@@ -2931,10 +2911,30 @@
 "order": null,
 "level": 60,
 "beta": null,
-"name": "Popular #3: Arms",
+"name": "Popular #2: Arms",
 "spec": "Arms",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/warrior/60/30303213132215201-05050005012-1-12"
+},
+{
+"class": "WARRIOR",
+"ranks": [
+"30303213002000000",
+"050530055120100231",
+"000000000000000000"
+],
+"points": [
+17,
+33,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Fury",
+"spec": "Fury",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/warrior/60/30303213002-050530055120100231--12"
 },
 {
 "class": "WARRIOR",
@@ -4001,7 +4001,7 @@
 "name": "Wrack Build",
 "spec": "Affliction",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-00111112222266999aaaaabbdfffffgjjjjjllnnnqBBBBBeee8~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-00111112222266999aaaaabbdfffffgjjjjjllnnnqBBBBBeee8~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/affliction-warlock-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -4230,7 +4230,7 @@
 "name": "Arcane Fire Talent Build",
 "spec": "Arcane",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-22222446666677999adddegggggfhhhillkkkkCCCmmmmmkrjju~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-22222446666677999adddegggggfhhhillkkkkCCCmmmmmkrjju~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/arcane-mage-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -4459,7 +4459,7 @@
 "name": "Mortal Strike Two Handed Build",
 "spec": "Arms",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-0002224445567778999aabbcdddddeegiiiiikkkkkqqqqqQrry~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-0002224445567778999aabbcdddddeegiiiiikkkkkqqqqqQrry~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/arms-warrior-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -4688,7 +4688,7 @@
 "name": "Mutilate Assassination",
 "spec": "Assassination",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-22222333555c488999abbRRRRRgfffdiihhhkkkmmm66nnrwwwA~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-22222333555c488999abbRRRRRgfffdiihhhkkkmmm66nnrwwwA~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/assassination-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -4917,7 +4917,7 @@
 "name": "Balance Default - Eclipse & DoTs",
 "spec": "Balance",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-000001111123344557999998cddd22fCCCCCDAAAAADDeeeeeBB~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-000001111123344557999998cddd22fCCCCCDAAAAADDeeeeeBB~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/balance-druid-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -5146,7 +5146,7 @@
 "name": "PvE Talent Build",
 "spec": "Beast Mastery",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-0000022551677777a99999cddeeeeefiiiiillllljjjmmqqqqq~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-0000022551677777a99999cddeeeeefiiiiillllljjjmmqqqqq~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -5373,7 +5373,7 @@
 "name": "Beast Mastery Hunter PvP / World / Leveling Talent Build",
 "spec": "Beast Mastery",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-000002255144677777a99999cddeeefwwwwwyyyyyDDDCFgggEF~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-000002255144677777a99999cddeeefwwwwwyyyyyDDDCFgggEF~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -5602,7 +5602,7 @@
 "name": "Sinister Strike Combat",
 "spec": "Combat",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-222223335554488ahhhiilmmmpp66nnrvvwwwSStuuuuusxssss~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-222223335554488ahhhiilmmmpp66nnrvvwwwSStuuuuusxssss~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/combat-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -5829,7 +5829,7 @@
 "name": "Backtstab Combat",
 "spec": "Combat",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-iihhhkkkmmmnn66wwvvwrSStuuusssssx2222233355588AAAAA~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-iihhhkkkmmmnn66wwvvwrSStuuusssssx2222233355588AAAAA~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/combat-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -6056,7 +6056,7 @@
 "name": "Venom Combat",
 "spec": "Combat",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-hhhiilmmmppnn66rvvwwwSStusssss222223335554488a9999g~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-hhhiilmmmppnn66rvvwwwSStusssss222223335554488a9999g~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/combat-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -6285,7 +6285,7 @@
 "name": "Demonic Pact Succubus Build",
 "spec": "Demonology",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-12jjjkkkkkonnnqpppssuuuxxxwyyyyyzCCCCCBBBBBGGGGGJJJ~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-12jjjkkkkkonnnqpppssuuuxxxwyyyyyzCCCCCBBBBBGGGGGJJJ~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/demonology-warlock-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -6514,7 +6514,7 @@
 "name": "Demonic Sacrifice Destruction Fire Talent Build",
 "spec": "Destruction",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-0011111jjjjjllnnnq2CCCCCEEEFFGGGGGHKJJJMNNNFOOOOOPF~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-0011111jjjjjllnnnq2CCCCCEEEFFGGGGGHKJJJMNNNFOOOOOPF~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/destruction-warlock-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -6741,7 +6741,7 @@
 "name": "Pandemic Destruction DoT Talent Build",
 "spec": "Destruction",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-001111122222999aaCCCCCFFFFFEEEGGGGGJJJHKMNNNOOOOOP8~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator#tc-001111122222999aaCCCCCFFFFFEEEGGGGGJJJHKMNNNOOOOOP8~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/destruction-warlock-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -6970,7 +6970,7 @@
 "name": "The Mitigation Machine",
 "spec": "Discipline",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-22222555558777aaa999dfffffeggghkkkkkmmmmmiiinpppssq~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-22222555558777aaa999dfffffeggghkkkkkmmmmmiiinpppssq~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/discipline-priest-healer-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -7199,7 +7199,7 @@
 "name": "Elemental PvE Raid Support Talent Build",
 "spec": "Elemental",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-11111444000055568899dddceeeeef9hhhhzzzzzAAAGCCCCCBJ~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-11111444000055568899dddceeeeef9hhhhzzzzzAAAGCCCCCBJ~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/elemental-shaman-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -7426,7 +7426,7 @@
 "name": "Elemental PvE Raid Maximum Throughput Talent Build",
 "spec": "Elemental",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-11111444000055568899dddceeeeef9hhhhzzzzzAAACCGh0iii~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-11111444000055568899dddceeeeef9hhhhzzzzzAAACCGh0iii~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/elemental-shaman-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -7653,7 +7653,7 @@
 "name": "PvP / World / Leveling Talent Build",
 "spec": "Elemental",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-111114445565000a9998dddc8eeeeefzzzzzAAADDGhhhhh00ii~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-111114445565000a9998dddc8eeeeefzzzzzAAADDGhhhhh00ii~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/elemental-shaman-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -7882,7 +7882,7 @@
 "name": "Standard Endgame PvE Build",
 "spec": "Enhancement",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-iiiiihhhhhkkkonrrrrrsllvvuutwwwwwx11111222555633388~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-iiiiihhhhhkkkonrrrrrsllvvuutwwwwwx11111222555633388~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -8109,7 +8109,7 @@
 "name": "Solo and Dungeon Level 60 Build",
 "spec": "Enhancement",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-hhhhhiiiiikkknoslrrlrrrvvuutwwwwwxzzzzzAAA000002225~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-hhhhhiiiiikkknoslrrlrrrvvuutwwwwwxzzzzzAAA000002225~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -8338,7 +8338,7 @@
 "name": "Hybrid Bear and Cat Talent Build",
 "spec": "Feral",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-gggggjjjiionnpprqsvwwssyyyyyzBBBBBCCCCC11111455ulll~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-gggggjjjiionnpprqsvwwssyyyyyzBBBBBCCCCC11111455ulll~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -8565,7 +8565,7 @@
 "name": "Bear Tank Focused Talent Build",
 "spec": "Feral",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-gggggiijjjlllmmmnnpporsssvyyyyyzxxxxxwwquBBBBBCCCCC~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-gggggiijjjlllmmmnnpporsssvyyyyyzxxxxxwwquBBBBBCCCCC~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -8792,7 +8792,7 @@
 "name": "Cat DPS Talent Build",
 "spec": "Feral",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-gggggiionnppsvwwssyyyyyBBBBBCCCCC11111454tthhhmmmqu~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-gggggiionnppsvwwssyyyyyBBBBBCCCCC11111454tthhhmmmqu~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -9021,7 +9021,7 @@
 "name": "Frostfire Bolt Talent Build",
 "spec": "Fire",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-CCCAADDDDDFHHHJMMMLEPPlllllkkkkkmmmmmrjjuvssswwwyyy~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-CCCAADDDDDFHHHJMMMLEPPlllllkkkkkmmmmmrjjuvssswwwyyy~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/fire-mage-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -9248,7 +9248,7 @@
 "name": "Fire Arcane Talent Build",
 "spec": "Fire",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-22222446666677adkkkkklllllmmmmmrjjvvvussswwwyyyzCCC~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-22222446666677adkkkkklllllmmmmmrjjvvvussswwwyyyzCCC~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/fire-mage-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -9477,7 +9477,7 @@
 "name": "Deep Frost Build",
 "spec": "Frost",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-CCBBBBBJDDDDMMMDLPPONNNHHHIRCQQQQQKKGGIIA3330044FFG~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-CCBBBBBJDDDDMMMDLPPONNNHHHIRCQQQQQKKGGIIA3330044FFG~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/frost-mage-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -9704,7 +9704,7 @@
 "name": "Cone of Cold Raiding Build - Arcane Meditation",
 "spec": "Frost",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-003334466666558ddBBBBBCCCDDDDDJKKMMMPPONNNQQQQQLRId~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-003334466666558ddBBBBBCCCDDDDDJKKMMMPPONNNQQQQQLRId~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/frost-mage-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -9931,7 +9931,7 @@
 "name": "Cone of Cold Raiding Build - Incineration",
 "spec": "Frost",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-0033344666BBBBBCCCDDDDDJKKMMMPPONNNQQQQQLRIkkkkkHHH~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-0033344666BBBBBCCCDDDDDJKKMMMPPONNNQQQQQLRIkkkkkHHH~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/frost-mage-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -10158,7 +10158,7 @@
 "name": "Frost Mage AoE Build",
 "spec": "Frost",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-AACCCGGGFFDDDDDJIIIHHHMMMPPNNNOR333006666644999dddL~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/mage-talent-calculator#tc-AACCCGGGFFDDDDDJIIIHHHMMMPPNNNOR333006666644999dddL~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/frost-mage-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -10387,7 +10387,7 @@
 "name": "Bloodthirst Dual Wield Build",
 "spec": "Fury",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-2220055444677708aaiiiiikkkkkqqllloooooQrrtssppvvxvq~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-2220055444677708aaiiiiikkkkkqqllloooooQrrtssppvvxvq~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/fury-warrior-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -10616,7 +10616,7 @@
 "name": "Light's Vigil Talent Build",
 "spec": "Holy",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-yyyyy11111ppBBB3333377222aaaaab88c996dPPfffffgDDDFF~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-yyyyy11111ppBBB3333377222aaaaab88c996dPPfffffgDDDFF~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/holy-paladin-healer-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -10845,7 +10845,7 @@
 "name": "Full Throttle Group Healer",
 "spec": "Holy",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-jjjkkkkkmmmmmnppprrruuvwwwwwyxxx22222555aaa8333999d~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-jjjkkkkkmmmmmnppprrruuvwwwwwyxxx22222555aaa8333999d~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -11074,7 +11074,7 @@
 "name": "Lone Wolf PvE Talent Build",
 "spec": "Marksmanship",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiillllljjjmmqqqqqprrsssuuuuuvwwwww00000kkkkgggko~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiillllljjjmmqqqqqprrsssuuuuuvwwwww00000kkkkgggko~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/marksmanship-hunter-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -11301,7 +11301,7 @@
 "name": "Pet PvE Talent Build",
 "spec": "Marksmanship",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiillllljjjmmqqqqqprrssuuuuuv00000225517777a6wwww~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiillllljjjmmqqqqqprrssuuuuuv00000225517777a6wwww~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/marksmanship-hunter-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -11528,7 +11528,7 @@
 "name": "PvP / World / Leveling Talent Build",
 "spec": "Marksmanship",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiillllljmmqqqqqprrssuuuuuv00000225517777a644tggg~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiillllljmmqqqqqprrssuuuuuv00000225517777a644tggg~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/marksmanship-hunter-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -11757,7 +11757,7 @@
 "name": "Deep Protection Talent Build",
 "spec": "Protection",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-iiiiijjjppoothhnnnqlllllwuuuuuvvvmyyyyyBBBzzFFDDHDh~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-iiiiijjjppoothhnnnqlllllwuuuuuvvvmyyyyyBBBzzFFDDHDh~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -11984,7 +11984,7 @@
 "name": "Deep Holy Talent Build",
 "spec": "Protection",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-iiiiijjjppoothhnnnqlwllllvvvOOOOO44444AA7788cc6bdee~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-iiiiijjjppoothhnnnqlwllllvvvOOOOO44444AA7788cc6bdee~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -11993,14 +11993,14 @@
 {
 "class": "WARRIOR",
 "ranks": [
-"05000000000000000",
-"055000050000000000",
-"050530120301021251"
+"30000000000000000",
+"050500050100000000",
+"050032120331021351"
 ],
 "points": [
-5,
-15,
-31
+3,
+16,
+32
 ],
 "order": [
 [
@@ -12025,23 +12025,23 @@
 ],
 [
 3,
-4
+5
 ],
 [
 3,
-4
+5
 ],
 [
 3,
-4
+5
 ],
 [
 3,
-4
+6
 ],
 [
 3,
-4
+6
 ],
 [
 3,
@@ -12057,18 +12057,6 @@
 ],
 [
 3,
-5
-],
-[
-3,
-5
-],
-[
-3,
-5
-],
-[
-3,
 10
 ],
 [
@@ -12078,6 +12066,18 @@
 [
 3,
 10
+],
+[
+3,
+11
+],
+[
+3,
+11
+],
+[
+3,
+11
 ],
 [
 3,
@@ -12094,6 +12094,10 @@
 [
 3,
 15
+],
+[
+3,
+16
 ],
 [
 3,
@@ -12128,26 +12132,6 @@
 18
 ],
 [
-1,
-2
-],
-[
-1,
-2
-],
-[
-1,
-2
-],
-[
-1,
-2
-],
-[
-1,
-2
-],
-[
 2,
 2
 ],
@@ -12169,23 +12153,23 @@
 ],
 [
 2,
-3
+4
 ],
 [
 2,
-3
+4
 ],
 [
 2,
-3
+4
 ],
 [
 2,
-3
+4
 ],
 [
 2,
-3
+4
 ],
 [
 2,
@@ -12206,6 +12190,22 @@
 [
 2,
 8
+],
+[
+2,
+10
+],
+[
+1,
+1
+],
+[
+1,
+1
+],
+[
+1,
+1
 ]
 ],
 "level": null,
@@ -12213,7 +12213,7 @@
 "name": "Raid Build",
 "spec": "Protection",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-zzzzzBBBBBEFFCCCHHHJLLMNNOOOOOP11111iiiiijjjjjqqqqq~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-zzzzzCCCDDEFFHHHIIIJLLMNNNOOOOOPiiiiikkkkkqqqqqQ000~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/protection-warrior-tank-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -12440,7 +12440,7 @@
 "name": "Dungeon Farming Build",
 "spec": "Protection",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-zzzzzCCCDDEFFHHHDJKKNNNMLOOOOOPiiiiijjjjjmqqqqQqL11~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/warrior-talent-calculator#tc-zzzzzCCCDDEFFHHHDJKKNNNMLOOOOOPiiiiijjjjjmqqqqQqL11~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/protection-warrior-tank-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -12669,7 +12669,7 @@
 "name": "Restoration Default Build",
 "spec": "Restoration",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-0000055BBBBBCCCCCDDDGGGGGHJJJKMMMLOOOOOP11111447228~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/druid-talent-calculator#tc-0000055BBBBBCCCCCDDDGGGGGHJJJKMMMLOOOOOP11111447228~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -12898,7 +12898,7 @@
 "name": "Restoration Standard Talent Build",
 "spec": "Restoration",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-zzzzzAAAyyGyyyFJHHHHLKKKHMMMMMNFFEEEhhhhhIIIIIiiiii~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/shaman-talent-calculator#tc-zzzzzAAAyyGyyyFJHHHHLKKKHMMMMMNFFEEEhhhhhIIIIIiiiii~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/restoration-shaman-healer-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -13127,7 +13127,7 @@
 "name": "Unsealed Wrath Talent Build",
 "spec": "Retribution",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-yyyyyzzBBBDDDEFFIIIH5JJJKLLLLLN11111jjjOOOOO44444AA~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-yyyyyzzBBBDDDEFFIIIH5JJJKLLLLLN11111jjjOOOOO44444AA~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/retribution-paladin-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -13354,7 +13354,7 @@
 "name": "Shockadin Talent Build",
 "spec": "Retribution",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-yyyyyzzBBBDDDEFFIIIH5JJJKLLLLLOOOOO44444AA877bcc86d~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/paladin-talent-calculator#tc-yyyyyzzBBBDDDEFFIIIH5JJJKLLLLLOOOOO44444AA877bcc86d~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/retribution-paladin-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -13583,7 +13583,7 @@
 "name": "Cookie Cutter Talent Build",
 "spec": "Shadow",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-zzzzzDDCCCCEGHHJIIIIIKKKMMLOOOOOPiii2222233355aaa55~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/priest-talent-calculator#tc-zzzzzDDCCCCEGHHJIIIIIKKKMMLOOOOOPiii2222233355aaa55~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/shadow-priest-ranged-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -13812,7 +13812,7 @@
 "name": "Subtlety Bleed Build",
 "spec": "Subtlety",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-AAAAADDLLyFFFJKKKGCCMNOPPPPPQhhiihm2222233355c5yymm~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/rogue-talent-calculator#tc-AAAAADDLLyFFFJKKKGCCMNOPPPPPQhhiihm2222233355c5yymm~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
@@ -14041,7 +14041,7 @@
 "name": "Melee Weaving Hunter Build",
 "spec": "Survival",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-wwwwwzzAAADDDCCGGGGGJJIILMMMMMNiiiiilllllojjjqqqqkp~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-wwwwwzzAAADDDCCGGGGGJJIILMMMMMNiiiiilllllojjjqqqqkp~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/survival-hunter-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -14268,7 +14268,7 @@
 "name": "Melee Hunter Build",
 "spec": "Survival",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiiwwwwwzzAAADDDCCGGGGGJJKKLlll000002211177777a99~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiiwwwwwzzAAADDDCCGGGGGJJKKLlll000002211177777a99~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/survival-hunter-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -14495,7 +14495,7 @@
 "name": "Melee-Weaving Ranged Talent Build",
 "spec": "Survival",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiiwwwwwzzAAADDDCCGGGGGJJIILMMMMMllllljjjonpqqqqq~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiiwwwwwzzAAADDDCCGGGGGJJIILMMMMMllllljjjonpqqqqq~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/survival-hunter-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 },
@@ -14722,7 +14722,7 @@
 "name": "Ranged-Only Talent Build",
 "spec": "Survival",
 "source": "Icy Veins",
-"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiiwwwwwzzAAADDDCCAAFFxIIJJxMMMMMllllljjjkopqqqq0~71427-116dcc74",
+"url": "https://www.icy-veins.com/wow-forever/hunter-talent-calculator#tc-iiiiiwwwwwzzAAADDDCCAAFFxIIJJxMMMMMllllljjjkopqqqq0~71542-732d20d1",
 "guide": "https://www.icy-veins.com/wow-forever/survival-hunter-melee-dps-pve-spec-builds-talents",
 "category": "PvE"
 }
