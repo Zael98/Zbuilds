@@ -14948,7 +14948,7 @@
 ],
 "level": null,
 "beta": null,
-"name": "Level 60 Raid Build",
+"name": "Level 60 Raid Builds",
 "spec": "Affliction",
 "source": "Warcraft Tavern",
 "url": "https://www.warcrafttavern.com/forever/tools/talent-calculator/warlock#?t=A11111222220088abbbcccccddhiiimmmmmpB22222446669C11111",
@@ -15175,10 +15175,237 @@
 ],
 "level": null,
 "beta": null,
-"name": "Level 60 Raid Build",
+"name": "Level 60 Raid Builds",
 "spec": "Affliction",
 "source": "Warcraft Tavern",
 "url": "https://www.warcrafttavern.com/forever/tools/talent-calculator/warlock#?t=A1111122222008abbbcccccddhmmmmmC111112222255599999ddd",
+"guide": "https://www.warcrafttavern.com/forever/guides/affliction-warlock/",
+"category": "PvE"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"25520123135011351",
+"0050203001000000000",
+"0000000000000000"
+],
+"points": [
+40,
+11,
+0
+],
+"order": [
+[
+1,
+1
+],
+[
+1,
+1
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+2
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+1,
+6
+],
+[
+1,
+7
+],
+[
+1,
+7
+],
+[
+1,
+8
+],
+[
+1,
+8
+],
+[
+1,
+8
+],
+[
+1,
+9
+],
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+1,
+11
+],
+[
+1,
+11
+],
+[
+1,
+11
+],
+[
+1,
+11
+],
+[
+1,
+11
+],
+[
+1,
+13
+],
+[
+1,
+14
+],
+[
+1,
+15
+],
+[
+1,
+15
+],
+[
+1,
+15
+],
+[
+1,
+16
+],
+[
+1,
+16
+],
+[
+1,
+16
+],
+[
+1,
+16
+],
+[
+1,
+16
+],
+[
+1,
+17
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+2,
+5
+],
+[
+2,
+5
+],
+[
+2,
+7
+],
+[
+2,
+7
+],
+[
+2,
+7
+],
+[
+2,
+10
+]
+],
+"level": null,
+"beta": null,
+"name": "Level 60 Raid Builds",
+"spec": "Affliction",
+"source": "Warcraft Tavern",
+"url": "https://www.warcrafttavern.com/forever/tools/talent-calculator/warlock#?t=A00111112222244688999abbbcccccehiiimmmmmpB22222446669",
 "guide": "https://www.warcrafttavern.com/forever/guides/affliction-warlock/",
 "category": "PvE"
 }
