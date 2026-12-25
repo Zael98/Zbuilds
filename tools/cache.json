@@ -3339,26 +3339,6 @@
 {
 "class": "PRIEST",
 "ranks": [
-"525335031030001001",
-"30515100202000000",
-"00000000000000000"
-],
-"points": [
-32,
-19,
-0
-],
-"order": null,
-"level": 60,
-"beta": null,
-"name": "Popular #4: Discipline",
-"spec": "Discipline",
-"source": "Talents Forever",
-"url": "https://talentsforever.com/priest/60/525335031030001001-30515100202--12"
-},
-{
-"class": "PRIEST",
-"ranks": [
 "005303001330010000",
 "03505103030021531",
 "00000000000000000"
@@ -3371,10 +3351,30 @@
 "order": null,
 "level": 60,
 "beta": null,
-"name": "Popular #5: Holy",
+"name": "Popular #4: Holy",
 "spec": "Holy",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/priest/60/00530300133001-03505103030021531--12"
+},
+{
+"class": "PRIEST",
+"ranks": [
+"525335031030001001",
+"30515100202000000",
+"00000000000000000"
+],
+"points": [
+32,
+19,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Discipline",
+"spec": "Discipline",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/priest/60/525335031030001001-30515100202--12"
 },
 {
 "class": "SHAMAN",
