@@ -3439,26 +3439,6 @@
 {
 "class": "SHAMAN",
 "ranks": [
-"0000000000000000",
-"055000000000000000",
-"5530003315513151"
-],
-"points": [
-0,
-10,
-41
-],
-"order": null,
-"level": 60,
-"beta": null,
-"name": "Popular #4: Restoration",
-"spec": "Restoration",
-"source": "Talents Forever",
-"url": "https://talentsforever.com/shaman/60/-055-5530003315513151-12"
-},
-{
-"class": "SHAMAN",
-"ranks": [
 "5500331023121351",
 "050000000000000000",
 "0530200010000000"
@@ -3475,6 +3455,26 @@
 "spec": "Elemental",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/shaman/60/5500331023121351-05-053020001-12"
+},
+{
+"class": "SHAMAN",
+"ranks": [
+"0000000000000000",
+"055000000000000000",
+"5530003315513151"
+],
+"points": [
+0,
+10,
+41
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #5: Restoration",
+"spec": "Restoration",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/shaman/60/-055-5530003315513151-12"
 },
 {
 "class": "MAGE",
@@ -3559,14 +3559,14 @@
 {
 "class": "MAGE",
 "ranks": [
-"230205200100300000",
-"05500301230133131",
-"002000000000000000"
+"203225001000200000",
+"50500301230133131",
+"003000000000000000"
 ],
 "points": [
-18,
+17,
 31,
-2
+3
 ],
 "order": null,
 "level": 60,
@@ -3574,7 +3574,7 @@
 "name": "Popular #9: Fire",
 "spec": "Fire",
 "source": "Talents Forever",
-"url": "https://talentsforever.com/mage/60/2302052001003-05500301230133131-002-12"
+"url": "https://talentsforever.com/mage/60/2032250010002-50500301230133131-003-12"
 },
 {
 "class": "WARLOCK",
@@ -62892,30 +62892,11 @@
 "cost": 600
 },
 {
-"id": 71,
-"name": "Defensive Stance",
-"rank": 1,
-"level": 10,
-"source": "quest"
-},
-{
 "id": 6546,
 "name": "Rend",
 "rank": 2,
 "level": 10,
 "cost": 600
-},
-{
-"id": 7386,
-"name": "Sunder Armor",
-"rank": 1,
-"level": 10
-},
-{
-"id": 355,
-"name": "Taunt",
-"rank": 1,
-"level": 10
 },
 {
 "id": 5242,
@@ -63128,24 +63109,11 @@
 "cost": 14000
 },
 {
-"id": 2458,
-"name": "Berserker Stance",
-"rank": 1,
-"level": 30,
-"source": "quest"
-},
-{
 "id": 7369,
 "name": "Cleave",
 "rank": 2,
 "level": 30,
 "cost": 12000
-},
-{
-"id": 20252,
-"name": "Intercept",
-"rank": 1,
-"level": 30
 },
 {
 "id": 6548,
@@ -63519,13 +63487,6 @@
 "cost": 60000
 },
 {
-"id": 25289,
-"name": "Battle Shout",
-"rank": 7,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 23894,
 "name": "Bloodthirst",
 "rank": 4,
@@ -63538,13 +63499,6 @@
 "rank": 5,
 "level": 60,
 "cost": 62000
-},
-{
-"id": 25286,
-"name": "Heroic Strike",
-"rank": 9,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 21553,
@@ -63566,13 +63520,6 @@
 "rank": 7,
 "level": 60,
 "cost": 62000
-},
-{
-"id": 25288,
-"name": "Revenge",
-"rank": 6,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 23925,
@@ -63714,13 +63661,6 @@
 "rank": 2,
 "level": 12,
 "cost": 1000
-},
-{
-"id": 7328,
-"name": "Redemption",
-"rank": 1,
-"level": 12,
-"source": "quest"
 },
 {
 "id": 20162,
@@ -64514,20 +64454,6 @@
 "cost": 44000
 },
 {
-"id": 25291,
-"name": "Blessing of Might",
-"rank": 7,
-"level": 60,
-"source": "drop"
-},
-{
-"id": 25290,
-"name": "Blessing of Wisdom",
-"rank": 6,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 20924,
 "name": "Consecration",
 "rank": 5,
@@ -64582,13 +64508,6 @@
 "rank": 3,
 "level": 60,
 "cost": 46000
-},
-{
-"id": 25292,
-"name": "Holy Light",
-"rank": 9,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 1239570,
@@ -64779,24 +64698,6 @@
 "cost": 400
 },
 {
-"id": 883,
-"name": "Call Pet",
-"rank": 1,
-"level": 10
-},
-{
-"id": 2641,
-"name": "Dismiss Pet",
-"rank": 1,
-"level": 10
-},
-{
-"id": 6991,
-"name": "Feed Pet",
-"rank": 1,
-"level": 10
-},
-{
 "id": 24604,
 "name": "Furious Howl",
 "rank": 1,
@@ -64832,24 +64733,11 @@
 "kind": "pet"
 },
 {
-"id": 982,
-"name": "Revive Pet",
-"rank": 1,
-"level": 10
-},
-{
 "id": 13549,
 "name": "Serpent Sting",
 "rank": 2,
 "level": 10,
 "cost": 400
-},
-{
-"id": 1515,
-"name": "Tame Beast",
-"rank": 1,
-"level": 10,
-"source": "quest"
 },
 {
 "id": 19883,
@@ -66462,13 +66350,6 @@
 "cost": 41052
 },
 {
-"id": 25296,
-"name": "Aspect of the Hawk",
-"rank": 7,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 27685,
 "name": "Charge",
 "rank": 6,
@@ -66553,13 +66434,6 @@
 "kind": "pet"
 },
 {
-"id": 25295,
-"name": "Serpent Sting",
-"rank": 9,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 1264482,
 "name": "Sonic Blast",
 "rank": 5,
@@ -66593,13 +66467,6 @@
 "rank": 4,
 "level": 60,
 "kind": "pet"
-},
-{
-"id": 19801,
-"name": "Tranquilizing Shot",
-"rank": 1,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 20906,
@@ -66785,13 +66652,6 @@
 {
 "id": 3420,
 "name": "Crippling Poison",
-"rank": 1,
-"level": 20,
-"kind": "poison"
-},
-{
-"id": 8681,
-"name": "Instant Poison",
 "rank": 1,
 "level": 20,
 "kind": "poison"
@@ -67367,38 +67227,10 @@
 "cost": 54000
 },
 {
-"id": 25300,
-"name": "Backstab",
-"rank": 9,
-"level": 60,
-"source": "drop"
-},
-{
-"id": 25347,
-"name": "Deadly Poison",
-"rank": 5,
-"level": 60,
-"kind": "poison"
-},
-{
 "id": 1325758,
 "name": "Death Mark",
 "rank": 4,
 "level": 60
-},
-{
-"id": 31016,
-"name": "Eviscerate",
-"rank": 9,
-"level": 60,
-"source": "drop"
-},
-{
-"id": 25302,
-"name": "Feint",
-"rank": 5,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 11286,
@@ -67499,34 +67331,6 @@
 "cost": 200
 },
 {
-"id": 1277455,
-"name": "Confounding Flash",
-"rank": 1,
-"level": 10,
-"source": "quest"
-},
-{
-"id": 13908,
-"name": "Desperate Prayer",
-"rank": 1,
-"level": 10,
-"source": "quest"
-},
-{
-"id": 1277370,
-"name": "Divine Grace",
-"rank": 1,
-"level": 10,
-"source": "quest"
-},
-{
-"id": 9035,
-"name": "Hex of Weakness",
-"rank": 1,
-"level": 10,
-"source": "quest"
-},
-{
 "id": 2053,
 "name": "Lesser Heal",
 "rank": 3,
@@ -67553,20 +67357,6 @@
 "rank": 2,
 "level": 10,
 "cost": 300
-},
-{
-"id": 10797,
-"name": "Starshards",
-"rank": 1,
-"level": 10,
-"source": "quest"
-},
-{
-"id": 2652,
-"name": "Touch of Weakness",
-"rank": 1,
-"level": 10,
-"source": "quest"
 },
 {
 "id": 588,
@@ -67674,39 +67464,11 @@
 "cost": 100
 },
 {
-"id": 1277331,
-"name": "Chastise",
-"rank": 1,
-"level": 20,
-"source": "quest"
-},
-{
-"id": 1277462,
-"name": "Contingency Plan",
-"rank": 1,
-"level": 20,
-"source": "quest"
-},
-{
-"id": 1277324,
-"name": "Dark Sacrifice",
-"rank": 1,
-"level": 20,
-"source": "quest"
-},
-{
 "id": 2944,
 "name": "Devouring Plague",
 "rank": 1,
 "level": 20,
 "cost": 300
-},
-{
-"id": 2651,
-"name": "Elune's Grace",
-"rank": 1,
-"level": 20,
-"source": "quest"
 },
 {
 "id": 9578,
@@ -67721,13 +67483,6 @@
 "rank": 1,
 "level": 20,
 "cost": 300
-},
-{
-"id": 13896,
-"name": "Feedback",
-"rank": 1,
-"level": 20,
-"source": "quest"
 },
 {
 "id": 2061,
@@ -67777,13 +67532,6 @@
 "rank": 1,
 "level": 20,
 "cost": 3000
-},
-{
-"id": 18137,
-"name": "Shadowguard",
-"rank": 1,
-"level": 20,
-"source": "quest"
 },
 {
 "id": 19261,
@@ -68507,13 +68255,6 @@
 "cost": 28000
 },
 {
-"id": 21562,
-"name": "Prayer of Fortitude",
-"rank": 1,
-"level": 48,
-"source": "drop"
-},
-{
 "id": 1309635,
 "name": "Shadow Word: Death",
 "rank": 3,
@@ -68731,13 +68472,6 @@
 "cost": 42000
 },
 {
-"id": 27683,
-"name": "Prayer of Shadow Protection",
-"rank": 1,
-"level": 56,
-"source": "drop"
-},
-{
 "id": 10890,
 "name": "Psychic Scream",
 "rank": 4,
@@ -68871,13 +68605,6 @@
 "cost": 2300
 },
 {
-"id": 25314,
-"name": "Greater Heal",
-"rank": 5,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 19285,
 "name": "Hex of Weakness",
 "rank": 6,
@@ -68934,25 +68661,11 @@
 "cost": 46000
 },
 {
-"id": 21564,
-"name": "Prayer of Fortitude",
-"rank": 2,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 10961,
 "name": "Prayer of Healing",
 "rank": 4,
 "level": 60,
 "cost": 46000
-},
-{
-"id": 25316,
-"name": "Prayer of Healing",
-"rank": 5,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 1240827,
@@ -68967,13 +68680,6 @@
 "rank": 1,
 "level": 60,
 "cost": 2300
-},
-{
-"id": 25315,
-"name": "Renew",
-"rank": 10,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 10955,
@@ -69023,13 +68729,6 @@
 "rank": 1,
 "level": 4,
 "cost": 100
-},
-{
-"id": 8071,
-"name": "Stoneskin Totem",
-"rank": 1,
-"level": 4,
-"source": "quest"
 },
 {
 "id": 2484,
@@ -69093,13 +68792,6 @@
 "rank": 1,
 "level": 10,
 "cost": 400
-},
-{
-"id": 3599,
-"name": "Searing Totem",
-"rank": 1,
-"level": 10,
-"source": "quest"
 },
 {
 "id": 8075,
@@ -69240,13 +68932,6 @@
 "rank": 1,
 "level": 20,
 "cost": 2200
-},
-{
-"id": 5394,
-"name": "Healing Stream Totem",
-"rank": 1,
-"level": 20,
-"source": "quest"
 },
 {
 "id": 8004,
@@ -70137,32 +69822,11 @@
 "cost": 34000
 },
 {
-"id": 29228,
-"name": "Flame Shock",
-"rank": 6,
-"level": 60,
-"source": "drop"
-},
-{
-"id": 25359,
-"name": "Grace of Air Totem",
-"rank": 3,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 10463,
 "name": "Healing Stream Totem",
 "rank": 5,
 "level": 60,
 "cost": 34000
-},
-{
-"id": 25357,
-"name": "Healing Wave",
-"rank": 10,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 10468,
@@ -70191,13 +69855,6 @@
 "rank": 6,
 "level": 60,
 "cost": 34000
-},
-{
-"id": 25361,
-"name": "Strength of Earth Totem",
-"rank": 5,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 16362,
@@ -71220,6 +70877,12 @@
 "cost": 40000
 },
 {
+"id": 10161,
+"name": "Cone of Cold",
+"rank": 5,
+"level": 58
+},
+{
 "id": 10054,
 "name": "Conjure Mana Ruby",
 "rank": 1,
@@ -71450,13 +71113,6 @@
 "cost": 300
 },
 {
-"id": 697,
-"name": "Summon Voidwalker",
-"rank": 1,
-"level": 10,
-"source": "quest"
-},
-{
 "id": 3716,
 "name": "Torment",
 "rank": 1,
@@ -71637,20 +71293,6 @@
 "rank": 4,
 "level": 20,
 "cost": 2000
-},
-{
-"id": 713,
-"name": "Summon Incubus",
-"rank": 1,
-"level": 20,
-"source": "quest"
-},
-{
-"id": 712,
-"name": "Summon Succubus",
-"rank": 1,
-"level": 20,
-"source": "quest"
 },
 {
 "id": 7809,
@@ -71910,13 +71552,6 @@
 "rank": 1,
 "level": 30,
 "cost": 6000
-},
-{
-"id": 691,
-"name": "Summon Felhunter",
-"rank": 1,
-"level": 30,
-"source": "quest"
 },
 {
 "id": 7810,
@@ -72521,13 +72156,6 @@
 "cost": 900
 },
 {
-"id": 1122,
-"name": "Inferno",
-"rank": 1,
-"level": 50,
-"source": "drop"
-},
-{
 "id": 17922,
 "name": "Searing Pain",
 "rank": 5,
@@ -72787,13 +72415,6 @@
 "cost": 1300
 },
 {
-"id": 25311,
-"name": "Corruption",
-"rank": 7,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 20757,
 "name": "Create Soulstone",
 "rank": 5,
@@ -72829,13 +72450,6 @@
 "cost": 26000
 },
 {
-"id": 25309,
-"name": "Immolate",
-"rank": 8,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 1293813,
 "name": "Incinerate",
 "rank": 3,
@@ -72850,32 +72464,11 @@
 "kind": "pet"
 },
 {
-"id": 18540,
-"name": "Ritual of Doom",
-"rank": 1,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 11661,
 "name": "Shadow Bolt",
 "rank": 9,
 "level": 60,
 "cost": 26000
-},
-{
-"id": 25307,
-"name": "Shadow Bolt",
-"rank": 10,
-"level": 60,
-"source": "drop"
-},
-{
-"id": 28610,
-"name": "Shadow Ward",
-"rank": 4,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 17752,
@@ -72962,23 +72555,11 @@
 "cost": 300
 },
 {
-"id": 6795,
-"name": "Growl",
-"rank": 1,
-"level": 10
-},
-{
 "id": 5232,
 "name": "Mark of the Wild",
 "rank": 2,
 "level": 10,
 "cost": 300
-},
-{
-"id": 6807,
-"name": "Maul",
-"rank": 1,
-"level": 10
 },
 {
 "id": 8924,
@@ -73000,12 +72581,6 @@
 "rank": 2,
 "level": 10,
 "cost": 300
-},
-{
-"id": 18960,
-"name": "Teleport: Moonglade",
-"rank": 1,
-"level": 10
 },
 {
 "id": 5229,
@@ -73894,13 +73469,6 @@
 "cost": 17000
 },
 {
-"id": 21849,
-"name": "Gift of the Wild",
-"rank": 1,
-"level": 50,
-"source": "drop"
-},
-{
 "id": 9888,
 "name": "Healing Touch",
 "rank": 9,
@@ -74167,27 +73735,6 @@
 "cost": 32000
 },
 {
-"id": 31018,
-"name": "Ferocious Bite",
-"rank": 6,
-"level": 60,
-"source": "drop"
-},
-{
-"id": 21850,
-"name": "Gift of the Wild",
-"rank": 2,
-"level": 60,
-"source": "drop"
-},
-{
-"id": 25297,
-"name": "Healing Touch",
-"rank": 11,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 17402,
 "name": "Hurricane",
 "rank": 3,
@@ -74237,13 +73784,6 @@
 "cost": 34000
 },
 {
-"id": 25299,
-"name": "Rejuvenation",
-"rank": 11,
-"level": 60,
-"source": "drop"
-},
-{
 "id": 1237951,
 "name": "Revive",
 "rank": 5,
@@ -74256,13 +73796,6 @@
 "rank": 6,
 "level": 60,
 "cost": 34000
-},
-{
-"id": 25298,
-"name": "Starfire",
-"rank": 7,
-"level": 60,
-"source": "drop"
 },
 {
 "id": 9863,
