@@ -3499,26 +3499,6 @@
 {
 "class": "MAGE",
 "ranks": [
-"230205200100300000",
-"00000000000000000",
-"052530001101331251"
-],
-"points": [
-18,
-0,
-33
-],
-"order": null,
-"level": 60,
-"beta": null,
-"name": "Popular #2: Frost",
-"spec": "Frost",
-"source": "Talents Forever",
-"url": "https://talentsforever.com/mage/60/2302052001003--052530001101331251-12"
-},
-{
-"class": "MAGE",
-"ranks": [
 "250205223100311531",
 "55000000200000000",
 "003000000000000000"
@@ -3531,10 +3511,30 @@
 "order": null,
 "level": 60,
 "beta": null,
-"name": "Popular #3: Arcane",
+"name": "Popular #2: Arcane",
 "spec": "Arcane",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/mage/60/250205223100311531-550000002-003-12"
+},
+{
+"class": "MAGE",
+"ranks": [
+"230205200100300000",
+"00000000000000000",
+"052530001101331251"
+],
+"points": [
+18,
+0,
+33
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #3: Frost",
+"spec": "Frost",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/mage/60/2302052001003--052530001101331251-12"
 },
 {
 "class": "MAGE",
@@ -3571,7 +3571,7 @@
 "order": null,
 "level": 60,
 "beta": null,
-"name": "Popular #9: Fire",
+"name": "Popular #8: Fire",
 "spec": "Fire",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/mage/60/2032250010002-50500301230133131-003-12"
@@ -43614,6 +43614,27 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/paladin/#build=auth-paladin-retribution-leveling",
 "category": "Leveo"
+},
+{
+"class": "PALADIN",
+"ranks": [
+"00000000000000000",
+"05322102513501531",
+"50203000200000000"
+],
+"points": [
+0,
+39,
+12
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Hardcore Protection Paladin Leveling Build",
+"spec": "Protection",
+"source": "RankedBoost",
+"url": "https://rankedboost.com/world-of-warcraft/forever/build/paladin/#build=auth-paladin-protection-leveling",
+"category": "Leveo"
 }
 ],
 "rankedboost:HUNTER": [
@@ -43956,6 +43977,27 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/priest/#build=auth-priest-shadow-leveling",
 "category": "Leveo"
+},
+{
+"class": "PRIEST",
+"ranks": [
+"025005031333011531",
+"32005000000000000",
+"00500000000000000"
+],
+"points": [
+36,
+10,
+5
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Hardcore Discipline Priest Leveling Build",
+"spec": "Discipline",
+"source": "RankedBoost",
+"url": "https://rankedboost.com/world-of-warcraft/forever/build/priest/#build=auth-priest-discipline-leveling",
+"category": "Leveo"
 }
 ],
 "rankedboost:SHAMAN": [
@@ -44277,6 +44319,27 @@
 "source": "RankedBoost",
 "url": "https://rankedboost.com/world-of-warcraft/forever/build/warlock/#build=auth-warlock-destruction-pvp",
 "category": "PvP"
+},
+{
+"class": "WARLOCK",
+"ranks": [
+"05500303000000000",
+"0055033201201301351",
+"0000000000000000"
+],
+"points": [
+16,
+35,
+0
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Hardcore Demonology Warlock Leveling Build",
+"spec": "Demonology",
+"source": "RankedBoost",
+"url": "https://rankedboost.com/world-of-warcraft/forever/build/warlock/#build=auth-warlock-demonology-leveling",
+"category": "Leveo"
 }
 ],
 "rankedboost:DRUID": [
