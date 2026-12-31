@@ -569,24 +569,10 @@ def legacy_data():
 
 # ---------------------------------------------------------------- trainer spells
 # Every spell rank a class trainer sells, with the level it is learned at and its spell id (talentsforever:
-# nt marks the ranks the trainer does not sell: talents, tomes, quests), and its training cost in copper from
-# Wowhead's Forever class abilities list (the base price; the addon prefers what it reads at the trainer).
-# A rank without a price says where it comes from instead, from Wowhead's source codes.
-SOURCES = {2: "drop", 4: "quest", 5: "vendor"}
-
-
-def trainer_costs(cls):
-    page = fetch(f"https://www.wowhead.com/forever/spells/abilities/{cls.lower()}")
-    out = {}
-    for entry in re.findall(r'\{"cat":[^{}]*?"id":\d+[^{}]*', page):
-        spell = int(re.search(r'"id":(\d+)', entry).group(1))
-        cost = re.search(r'"trainingcost":(\d+)', entry)
-        source = re.search(r'"source":\[(\d+)', entry)
-        if cost:
-            out[spell] = {"cost": int(cost.group(1))}
-        elif source and int(source.group(1)) in SOURCES:
-            out[spell] = {"source": SOURCES[int(source.group(1))]}
-    return out
+# nt marks the ranks the trainer does not sell: talents, tomes, quests). The training costs (copper) and the
+# sources of the unpriced ranks (drop, quest, vendor) came from Wowhead's Forever class abilities lists until Wowhead
+# started refusing robots (403, since 2026-12-28): they are carried over from the last run now, and a rank without a
+# price gets the one the addon reads at the trainer.
 
 
 # Spellbook tabs whose spells are not the class's own: pet and demon abilities (learned by the pet) and poisons.
@@ -607,33 +593,13 @@ def trainer_data():
         if (cls, spell) in kinds:
             entry["kind"] = kinds[(cls, spell)]
         out.setdefault(cls.upper().replace(" ", ""), []).append(entry)
-    # a class whose Wowhead page fails, or suddenly prices less than half its ranks (the page changed),
-    # keeps the prices and sources of the last good run, and says so in the problems issue
     old = {sp["id"]: {k: sp[k] for k in ("cost", "source") if k in sp}
            for spells in (cache_old.get("trainer") or [{}])[0].values() for sp in spells}
-    failed, blocked = [], None   # (Wowhead refuses robots at times: after a 403 the other classes are not asked)
     for cls, spells in out.items():
         spells.sort(key=lambda sp: (sp["level"], sp["name"], sp["rank"]))
-        try:
-            if blocked:
-                raise blocked
-            cost = trainer_costs(cls)
-            own = [sp for sp in spells if "kind" not in sp]
-            priced = sum(1 for sp in own if "cost" in cost.get(sp["id"], {}))
-            if priced < len(own) / 2:
-                raise ValueError(f"only {priced} of {len(own)} ranks priced (the page may have changed)")
-        except Exception as e:
-            warn(f"trainer {cls}: {e}")
-            if getattr(e, "code", None) == 403:
-                blocked = e
-            failed.append((cls, str(e)))
-            cost = old
         for sp in spells:
-            sp.update(cost.get(sp["id"], {}))
+            sp.update(old.get(sp["id"], {}))
         print(f"  trainer {cls}: {len(spells)} ranks, {sum('cost' in sp for sp in spells)} with a cost")
-    if failed:   # one line for them all (the addon replaces these prices with those read at the trainer)
-        why = sorted(set(e for _, e in failed))
-        problems.append(f"trainer prices of {', '.join(c for c, _ in failed)}: {'; '.join(why)} (kept the last good prices)")
     return out
 
 
