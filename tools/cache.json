@@ -3071,7 +3071,7 @@
 "order": null,
 "level": 60,
 "beta": null,
-"name": "Popular #5: Holy",
+"name": "Popular #6: Holy",
 "spec": "Holy",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/paladin/60/50320215022101251-501221-0503-12"
@@ -3439,6 +3439,26 @@
 {
 "class": "SHAMAN",
 "ranks": [
+"0000000000000000",
+"055000000000000000",
+"5530003315513151"
+],
+"points": [
+0,
+10,
+41
+],
+"order": null,
+"level": 60,
+"beta": null,
+"name": "Popular #4: Restoration",
+"spec": "Restoration",
+"source": "Talents Forever",
+"url": "https://talentsforever.com/shaman/60/-055-5530003315513151-12"
+},
+{
+"class": "SHAMAN",
+"ranks": [
 "5500331023121351",
 "050000000000000000",
 "0530200010000000"
@@ -3455,26 +3475,6 @@
 "spec": "Elemental",
 "source": "Talents Forever",
 "url": "https://talentsforever.com/shaman/60/5500331023121351-05-053020001-12"
-},
-{
-"class": "SHAMAN",
-"ranks": [
-"0000000000000000",
-"055000000000000000",
-"5530003315513151"
-],
-"points": [
-0,
-10,
-41
-],
-"order": null,
-"level": 60,
-"beta": null,
-"name": "Popular #5: Restoration",
-"spec": "Restoration",
-"source": "Talents Forever",
-"url": "https://talentsforever.com/shaman/60/-055-5530003315513151-12"
 },
 {
 "class": "MAGE",
